@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-11-28 22:12:12 UTC",
+ "fetched_at": "2026-11-29 22:13:02 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 350,
-  "follows_count": 259,
-  "media_count": 88,
+  "followers_count": 352,
+  "follows_count": 260,
+  "media_count": 90,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 324,
-      "end_time": "2026-11-27T08:00:00+0000"
+      "value": 1119,
+      "end_time": "2026-11-28T08:00:00+0000"
      },
      {
-      "value": 433,
-      "end_time": "2026-11-28T08:00:00+0000"
+      "value": 146,
+      "end_time": "2026-11-29T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -32,12 +32,12 @@
     "period": "day",
     "values": [
      {
-      "value": 0,
-      "end_time": "2026-11-27T08:00:00+0000"
+      "value": 3,
+      "end_time": "2026-11-28T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-11-28T08:00:00+0000"
+      "end_time": "2026-11-29T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 2
+     "value": 4
     }
    },
    {
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 5
+     "value": 10
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 5
+     "value": 12
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 836
+     "value": 1424
     }
    },
    {
@@ -104,43 +104,75 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 756
+     "value": 1253
     }
    }
   ]
  },
  "media": [
   {
-   "id": "17915389227482032",
+   "id": "18157761154550175",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "timestamp": "2026-11-28T22:00:22+0000",
+   "timestamp": "2026-11-29T22:00:03+0000",
    "like_count": 0,
    "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DgTRvkTss2f/",
-   "title": "코스닥 한 주 새 9.8% 급등 📈",
+   "permalink": "https://www.instagram.com/reel/DgV2gafhi9c/",
+   "title": "코스피 한 달 새 17.2% 급락 📉",
    "reach": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 0,
+   "views": 1,
    "ig_reels_avg_watch_time": 0
+  },
+  {
+   "id": "18127204285936627",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-29T12:00:02+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgUx1rphTeM/",
+   "title": "KODEX 200선물인버스2X, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 122,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "views": 123,
+   "ig_reels_avg_watch_time": 2873
+  },
+  {
+   "id": "17915389227482032",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-11-28T22:00:22+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgTRvkTss2f/",
+   "title": "코스닥 한 주 새 9.8% 급등 📈",
+   "reach": 112,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "views": 119,
+   "ig_reels_avg_watch_time": 2987
   },
   {
    "id": "18122278064323031",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-11-28T12:00:07+0000",
-   "like_count": 1,
+   "like_count": 4,
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgSNDVxTZSl/",
    "title": "QQQM, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 424,
-   "saved": 2,
+   "reach": 1029,
+   "saved": 5,
    "shares": 0,
-   "total_interactions": 3,
-   "views": 478,
-   "ig_reels_avg_watch_time": 5547
+   "total_interactions": 9,
+   "views": 1168,
+   "ig_reels_avg_watch_time": 6057
   },
   {
    "id": "17900076192416627",
@@ -167,12 +199,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgQhrdiNwwH/",
    "title": "KODEX 미국나스닥100TR, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 167,
+   "reach": 168,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 176,
-   "ig_reels_avg_watch_time": 2780
+   "views": 177,
+   "ig_reels_avg_watch_time": 2853
   },
   {
    "id": "18049003472684817",
@@ -199,12 +231,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgNF1OYNgvR/",
    "title": "JEPI로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 180,
+   "reach": 181,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 192,
-   "ig_reels_avg_watch_time": 3978
+   "views": 194,
+   "ig_reels_avg_watch_time": 4095
   },
   {
    "id": "18124516309984518",
@@ -215,12 +247,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgNDh8fS1t0/",
    "title": "TIGER 200, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 110,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 120,
-   "ig_reels_avg_watch_time": 2633
+   "views": 121,
+   "ig_reels_avg_watch_time": 2773
   },
   {
    "id": "17959593153272738",
@@ -375,12 +407,12 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DgCicbrAM5c/",
    "title": "매달 10만원 배당 달력, 조합 4가지를 한 장으로 정리했어요 📄",
-   "reach": 111,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
-   "views": 141,
-   "ig_reels_avg_watch_time": 4109
+   "views": 143,
+   "ig_reels_avg_watch_time": 4191
   },
   {
    "id": "17994427232862019",
@@ -443,8 +475,8 @@
    "saved": 3,
    "shares": 5,
    "total_interactions": 10,
-   "views": 1205,
-   "ig_reels_avg_watch_time": 6589
+   "views": 1206,
+   "ig_reels_avg_watch_time": 6585
   },
   {
    "id": "18105176894185677",
@@ -802,12 +834,12 @@
    "comments_count": 2,
    "permalink": "https://www.instagram.com/reel/DfpCu0_itvT/",
    "title": "JEPQ로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 280,
+   "reach": 281,
    "saved": 1,
    "shares": 9,
    "total_interactions": 18,
-   "views": 318,
-   "ig_reels_avg_watch_time": 6256
+   "views": 319,
+   "ig_reels_avg_watch_time": 6375
   },
   {
    "id": "18116057414615269",
@@ -848,12 +880,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DfngK-VlMaN/",
    "title": "코스피 하루 새 4.4% 급등 📈",
-   "reach": 118,
+   "reach": 119,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
-   "views": 133,
-   "ig_reels_avg_watch_time": 3022
+   "views": 134,
+   "ig_reels_avg_watch_time": 3028
   },
   {
    "id": "17975784756167739",
@@ -864,7 +896,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DfmbntTlMYz/",
    "title": "매달 10만원 배당, 4,450만원으로도 될까요? 🥚",
-   "reach": 160,
+   "reach": 161,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
@@ -1454,7 +1486,7 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "views": 21
+   "views": 22
   },
   {
    "id": "18647933578049829",
