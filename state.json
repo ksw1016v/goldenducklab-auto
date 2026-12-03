@@ -749,6 +749,14 @@
    "repost": false,
    "media_id": "18037334345885064",
    "at": "2026-12-02 22:00:21"
+  },
+  {
+   "no": 28,
+   "slug": "etf-28",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18165537550503234",
+   "at": "2026-12-03 12:00:34"
   }
  ],
  "etf_published": [
@@ -778,7 +786,8 @@
   "252670",
   "JEPQ",
   "458730",
-  "VGT"
+  "VGT",
+  "XLK"
  ],
  "etf_reels": [
   "QQQ",
@@ -802,7 +811,8 @@
   "379810",
   "QQQM",
   "252670",
-  "VGT"
+  "VGT",
+  "XLK"
  ],
  "income_published": [
   "PG",
