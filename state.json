@@ -757,6 +757,14 @@
    "repost": false,
    "media_id": "18165537550503234",
    "at": "2026-12-03 12:00:34"
+  },
+  {
+   "no": 8,
+   "slug": "inc-08",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18121288160047154",
+   "at": "2026-12-03 12:20:29"
   }
  ],
  "etf_published": [
@@ -821,7 +829,8 @@
   "VYM",
   "JEPQ",
   "O",
-  "JEPI"
+  "JEPI",
+  "MSFT"
  ],
  "income_reels": [
   "PG",
@@ -830,7 +839,8 @@
   "VYM",
   "JEPQ",
   "O",
-  "JEPI"
+  "JEPI",
+  "MSFT"
  ],
  "toon_published": [
   "toon-00",
