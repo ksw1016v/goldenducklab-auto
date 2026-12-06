@@ -813,6 +813,14 @@
    "repost": false,
    "media_id": "18124093510949111",
    "at": "2026-12-05 21:59:49"
+  },
+  {
+   "no": 31,
+   "slug": "etf-31",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18204223429337625",
+   "at": "2026-12-06 11:59:44"
   }
  ],
  "etf_published": [
@@ -845,7 +853,8 @@
   "VGT",
   "XLK",
   "379800",
-  "EWY"
+  "EWY",
+  "JEPI"
  ],
  "etf_reels": [
   "QQQ",
@@ -872,7 +881,8 @@
   "VGT",
   "XLK",
   "379800",
-  "EWY"
+  "EWY",
+  "JEPI"
  ],
  "income_published": [
   "PG",
