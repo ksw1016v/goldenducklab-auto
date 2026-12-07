@@ -294,14 +294,14 @@
     2.62,
     -0.45,
     -0.93,
-    null,
+    -3.1,
     null
    ]
   },
-  "last_month": "2026-10",
+  "last_month": "2026-11",
   "close_2005": 1248.29,
-  "close_last": 7323.63,
-  "last_date": "2026-11-18"
+  "close_last": 7297.07,
+  "last_date": "2026-12-04"
  },
  "NDX": {
   "ticker": "^IXIC",
@@ -598,14 +598,14 @@
     3.93,
     1.86,
     -5.3,
-    null,
+    -3.77,
     null
    ]
   },
-  "last_month": "2026-10",
+  "last_month": "2026-11",
   "close_2005": 2205.32,
-  "close_last": 24429.88,
-  "last_date": "2026-11-18"
+  "close_last": 24186.78,
+  "last_date": "2026-12-04"
  },
  "KOSPI": {
   "ticker": "^KS11",
@@ -902,13 +902,13 @@
     3.4,
     0.26,
     -16.19,
-    null,
+    -8.89,
     null
    ]
   },
-  "last_month": "2026-10",
+  "last_month": "2026-11",
   "close_2005": 1379.37,
-  "close_last": 5137.89,
-  "last_date": "2026-11-19"
+  "close_last": 5240.98,
+  "last_date": "2026-12-07"
  }
 }
