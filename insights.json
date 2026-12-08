@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-06 22:25:19 UTC",
+ "fetched_at": "2026-12-08 04:29:25 UTC",
  "account": {
   "id": "17841465585453824",
   "followers_count": 343,
   "follows_count": 260,
-  "media_count": 107,
+  "media_count": 111,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 238,
-      "end_time": "2026-12-05T08:00:00+0000"
+      "value": 1143,
+      "end_time": "2026-12-06T08:00:00+0000"
      },
      {
-      "value": 123,
-      "end_time": "2026-12-06T08:00:00+0000"
+      "value": 418,
+      "end_time": "2026-12-07T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -33,11 +33,11 @@
     "values": [
      {
       "value": 0,
-      "end_time": "2026-12-05T08:00:00+0000"
+      "end_time": "2026-12-06T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-06T08:00:00+0000"
+      "end_time": "2026-12-07T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 1
+     "value": 9
     }
    },
    {
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 4
+     "value": 9
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 5
+     "value": 12
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 402
+     "value": 1749
     }
    },
    {
@@ -104,43 +104,107 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 360
+     "value": 1545
     }
    }
   ]
  },
  "media": [
   {
+   "id": "17970436287238431",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-08T03:10:44+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgrAapWBBc8/",
+   "title": "보너스 300만원, 한 번에 넣었는데 다음 달 떨어지면 어떡하죠? 😰",
+   "reach": 59,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 75,
+   "ig_reels_avg_watch_time": 5784
+  },
+  {
+   "id": "18199819402396044",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-07T21:59:58+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dgqc2lKNB8K/",
+   "title": "코스피 하루 새 5.0% 급락 📉",
+   "reach": 106,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "views": 117,
+   "ig_reels_avg_watch_time": 2800
+  },
+  {
+   "id": "18121506442799481",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-07T11:59:48+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgpYKgyRVfS/",
+   "title": "IVV, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 141,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 150,
+   "ig_reels_avg_watch_time": 4798
+  },
+  {
+   "id": "17927390667452168",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-07T03:09:47+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/Dgobgl4Babz/",
+   "title": "지난 20년, 12월에 미국 주식은 13번 올랐어요 📈",
+   "reach": 106,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 112,
+   "ig_reels_avg_watch_time": 2751
+  },
+  {
    "id": "18655336996036240",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-06T21:59:19+0000",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgn3-yDIbJM/",
    "title": "S&P 500 한 달 새 5.1% 급락 📉",
-   "reach": 0,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0,
-   "views": 1,
-   "ig_reels_avg_watch_time": 0
+   "total_interactions": 2,
+   "views": 116,
+   "ig_reels_avg_watch_time": 3700
   },
   {
    "id": "18204223429337625",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-06T11:59:38+0000",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgmzW96t_iw/",
    "title": "JEPI, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 113,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 2,
-   "views": 128,
-   "ig_reels_avg_watch_time": 3722
+   "reach": 1054,
+   "saved": 2,
+   "shares": 1,
+   "total_interactions": 5,
+   "views": 1163,
+   "ig_reels_avg_watch_time": 6155
   },
   {
    "id": "18124093510949111",
@@ -151,12 +215,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DglTPAxxVVX/",
    "title": "비트코인 한 주 새 26.9% 급락 📉",
-   "reach": 111,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 120,
-   "ig_reels_avg_watch_time": 4276
+   "views": 121,
+   "ig_reels_avg_watch_time": 4251
   },
   {
    "id": "17939966559415855",
@@ -167,12 +231,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgkOj7sur7z/",
    "title": "EWY, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 106,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 115,
-   "ig_reels_avg_watch_time": 2098
+   "views": 116,
+   "ig_reels_avg_watch_time": 2093
   },
   {
    "id": "18020464457973098",
@@ -183,12 +247,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgiubP9B7Xa/",
    "title": "코스피 하루 새 3.2% 급등 📈",
-   "reach": 106,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 119,
-   "ig_reels_avg_watch_time": 4415
+   "views": 120,
+   "ig_reels_avg_watch_time": 4386
   },
   {
    "id": "17867677209695125",
@@ -199,12 +263,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DghpxFrR8lw/",
    "title": "KODEX 미국S&P500TR, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 181,
+   "reach": 182,
    "saved": 2,
    "shares": 0,
    "total_interactions": 3,
-   "views": 198,
-   "ig_reels_avg_watch_time": 5239
+   "views": 199,
+   "ig_reels_avg_watch_time": 5357
   },
   {
    "id": "18133775140869745",
@@ -215,12 +279,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DggtSAohdj2/",
    "title": "친구가 코인으로 벌었대서 저도 사고 싶었어요 😰",
-   "reach": 69,
+   "reach": 70,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 75,
-   "ig_reels_avg_watch_time": 2086
+   "views": 76,
+   "ig_reels_avg_watch_time": 2076
   },
   {
    "id": "18110012600644017",
@@ -231,12 +295,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DggJqp2MlWD/",
    "title": "원/달러 환율 1년 중 최저 📉",
-   "reach": 107,
+   "reach": 108,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 120,
-   "ig_reels_avg_watch_time": 2104
+   "views": 121,
+   "ig_reels_avg_watch_time": 2100
   },
   {
    "id": "18121288160047154",
@@ -370,15 +434,15 @@
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "timestamp": "2026-11-30T11:59:41+0000",
-   "like_count": 2,
-   "comments_count": 0,
+   "like_count": 3,
+   "comments_count": 1,
    "permalink": "https://www.instagram.com/p/DgXWoomjfss/",
    "title": "JEPQ, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 7,
+   "reach": 8,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 2,
-   "views": 9
+   "total_interactions": 4,
+   "views": 11
   },
   {
    "id": "18157761154550175",
@@ -437,12 +501,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgSNDVxTZSl/",
    "title": "QQQM, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 1036,
+   "reach": 1038,
    "saved": 5,
    "shares": 0,
    "total_interactions": 9,
-   "views": 1178,
-   "ig_reels_avg_watch_time": 6119
+   "views": 1179,
+   "ig_reels_avg_watch_time": 6140
   },
   {
    "id": "17900076192416627",
@@ -453,12 +517,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgQs1_Up2MG/",
    "title": "반도체지수 하루 새 4.7% 급등 📈",
-   "reach": 111,
+   "reach": 112,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 119,
-   "ig_reels_avg_watch_time": 2792
+   "views": 120,
+   "ig_reels_avg_watch_time": 2777
   },
   {
    "id": "18129034957934502",
@@ -693,12 +757,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgBQYm2AnYv/",
    "title": "S&P 500 한 주 새 8.6% 급락 📉",
-   "reach": 115,
+   "reach": 116,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 126,
-   "ig_reels_avg_watch_time": 2981
+   "views": 128,
+   "ig_reels_avg_watch_time": 3099
   },
   {
    "id": "17963858796214612",
@@ -713,8 +777,8 @@
    "saved": 2,
    "shares": 1,
    "total_interactions": 8,
-   "views": 1298,
-   "ig_reels_avg_watch_time": 4958
+   "views": 1299,
+   "ig_reels_avg_watch_time": 4954
   },
   {
    "id": "17969017263214960",
@@ -725,12 +789,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Df-rQZ0Avn0/",
    "title": "나스닥 하루 새 5.3% 급락 📉",
-   "reach": 127,
+   "reach": 128,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 144,
-   "ig_reels_avg_watch_time": 5049
+   "views": 145,
+   "ig_reels_avg_watch_time": 5015
   },
   {
    "id": "18079732595754104",
@@ -1029,8 +1093,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
-   "views": 138,
-   "ig_reels_avg_watch_time": 2925
+   "views": 139,
+   "ig_reels_avg_watch_time": 2904
   },
   {
    "id": "18110613125257914",
@@ -1399,12 +1463,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DfhHww3jLwC/",
    "title": "SCHD로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 176,
+   "reach": 177,
    "saved": 0,
    "shares": 0,
    "total_interactions": 5,
-   "views": 196,
-   "ig_reels_avg_watch_time": 5401
+   "views": 198,
+   "ig_reels_avg_watch_time": 5600
   },
   {
    "id": "18413908198088407",
@@ -1430,7 +1494,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dfg2PSSkZe8/",
    "title": "월급은 그대로인데, 왜 점점 가난해지는 기분일까요?",
-   "reach": 130,
+   "reach": 131,
    "saved": 0,
    "shares": 0,
    "total_interactions": 5,
@@ -1584,12 +1648,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DfcrCOzlZBp/",
    "title": "TIGER 미국S&P500, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 696,
+   "reach": 697,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "views": 767,
-   "ig_reels_avg_watch_time": 4286
+   "views": 769,
+   "ig_reels_avg_watch_time": 4283
   },
   {
    "id": "18146735170590906",
@@ -1620,68 +1684,6 @@
    "shares": 0,
    "total_interactions": 4,
    "views": 18
-  },
-  {
-   "id": "18120831200471919",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-07T00:48:26+0000",
-   "like_count": 11,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/Dfa7fGcGRtR/",
-   "title": "SCHD, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 2601,
-   "saved": 17,
-   "shares": 1,
-   "total_interactions": 29,
-   "views": 2988,
-   "ig_reels_avg_watch_time": 9079
-  },
-  {
-   "id": "17873765601645383",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-06T17:18:03+0000",
-   "like_count": 4,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/DfaH_TVkilp/",
-   "title": "SCHD, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 14,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "views": 25
-  },
-  {
-   "id": "18060771512559422",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-06T04:51:20+0000",
-   "like_count": 4,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/DfYyhQNDw4k/",
-   "title": "연 4% 적금, 이자가 생각보다 적어서 놀라신 적 있나요? 🥚",
-   "reach": 16,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "views": 33
-  },
-  {
-   "id": "17977310595149352",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-05T17:57:30+0000",
-   "like_count": 6,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfXnqdAFBRN/",
-   "title": "QQQ, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 1850,
-   "saved": 9,
-   "shares": 4,
-   "total_interactions": 19,
-   "views": 2153,
-   "ig_reels_avg_watch_time": 6963
   }
  ]
 }
