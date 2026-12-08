@@ -861,6 +861,14 @@
    "repost": false,
    "media_id": "17970436287238431",
    "at": "2026-12-08 03:10:51"
+  },
+  {
+   "no": 33,
+   "slug": "etf-33",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18105356612400904",
+   "at": "2026-12-08 11:59:33"
   }
  ],
  "etf_published": [
@@ -895,7 +903,8 @@
   "379800",
   "EWY",
   "JEPI",
-  "IVV"
+  "IVV",
+  "GLD"
  ],
  "etf_reels": [
   "QQQ",
@@ -924,7 +933,8 @@
   "379800",
   "EWY",
   "JEPI",
-  "IVV"
+  "IVV",
+  "GLD"
  ],
  "income_published": [
   "PG",
