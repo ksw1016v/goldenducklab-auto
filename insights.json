@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-10 05:49:29 UTC",
+ "fetched_at": "2026-12-11 07:41:48 UTC",
  "account": {
   "id": "17841465585453824",
   "followers_count": 342,
   "follows_count": 260,
-  "media_count": 115,
+  "media_count": 118,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 193,
-      "end_time": "2026-12-08T08:00:00+0000"
-     },
-     {
       "value": 230,
       "end_time": "2026-12-09T08:00:00+0000"
+     },
+     {
+      "value": 294,
+      "end_time": "2026-12-10T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -32,12 +32,12 @@
     "period": "day",
     "values": [
      {
-      "value": 2,
-      "end_time": "2026-12-08T08:00:00+0000"
+      "value": 0,
+      "end_time": "2026-12-09T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-09T08:00:00+0000"
+      "end_time": "2026-12-10T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 5
+     "value": 4
     }
    },
    {
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 5
+     "value": 4
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 6
+     "value": 3
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 529
+     "value": 610
     }
    },
    {
@@ -104,12 +104,60 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 396
+     "value": 506
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "18109773596571003",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-11T03:10:10+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgyuvfnB1hn/",
+   "title": "월세 1년이면 660만원, 버리는 돈 같았어요 🫠",
+   "reach": 102,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "views": 111,
+   "ig_reels_avg_watch_time": 4248
+  },
+  {
+   "id": "17994292983111339",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-10T12:20:06+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgxI4c8v1Pg/",
+   "title": "브로드컴으로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
+   "reach": 104,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 109,
+   "ig_reels_avg_watch_time": 3898
+  },
+  {
+   "id": "18032724527862140",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-10T11:59:44+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DgxGjOnvjew/",
+   "title": "QYLD, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 111,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 119,
+   "ig_reels_avg_watch_time": 3146
+  },
   {
    "id": "18421545229083063",
    "media_type": "VIDEO",
@@ -119,12 +167,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgvmfvgtC7R/",
    "title": "코스닥 하루 새 3.1% 급등 📈",
-   "reach": 104,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 117,
-   "ig_reels_avg_watch_time": 3384
+   "views": 118,
+   "ig_reels_avg_watch_time": 3383
   },
   {
    "id": "18654092074028195",
@@ -188,7 +236,7 @@
    "shares": 0,
    "total_interactions": 1,
    "views": 124,
-   "ig_reels_avg_watch_time": 4230
+   "ig_reels_avg_watch_time": 4402
   },
   {
    "id": "18199819402396044",
@@ -1641,52 +1689,6 @@
    "total_interactions": 13,
    "views": 1506,
    "ig_reels_avg_watch_time": 5282
-  },
-  {
-   "id": "18435063865196590",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-08T12:00:14+0000",
-   "like_count": 4,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/DfetNIWIE7D/",
-   "title": "VOO, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 11,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "views": 25
-  },
-  {
-   "id": "18153180862558224",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-08T03:10:18+0000",
-   "like_count": 6,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfdwgaEGsZI/",
-   "title": "P&G로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 212,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 6,
-   "views": 236,
-   "ig_reels_avg_watch_time": 5438
-  },
-  {
-   "id": "17914660302509261",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-08T03:09:33+0000",
-   "like_count": 4,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/Dfdwd1PFFes/",
-   "title": "P&G로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 10,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "views": 31
   }
  ]
 }
