@@ -917,6 +917,14 @@
    "repost": false,
    "media_id": "18109773596571003",
    "at": "2026-12-11 03:10:18"
+  },
+  {
+   "no": 36,
+   "slug": "etf-36",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18122357272806036",
+   "at": "2026-12-11 12:00:39"
   }
  ],
  "etf_published": [
@@ -954,7 +962,8 @@
   "IVV",
   "GLD",
   "381170",
-  "QYLD"
+  "QYLD",
+  "229200"
  ],
  "etf_reels": [
   "QQQ",
@@ -986,7 +995,8 @@
   "IVV",
   "GLD",
   "381170",
-  "QYLD"
+  "QYLD",
+  "229200"
  ],
  "income_published": [
   "PG",
