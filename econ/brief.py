@@ -207,18 +207,19 @@ def build(mode=None):
                 "dir": updown(m), "spark": m["m1"], "date": m["date"], "m1": m["chg_1m_pct"]}
 
     macro = []
-    if "CUUR0000SA0" in mac:
-        c = mac["CUUR0000SA0"]
-        macro.append(["미국 물가(CPI)", f"{c['value']:.1f}%", f"{int(c['date'][5:])}월 · 전월 {c['prev']:.1f}%"])
-    if "CUUR0000SA0L1E" in mac:
-        c = mac["CUUR0000SA0L1E"]
-        macro.append(["근원 물가", f"{c['value']:.1f}%", f"{int(c['date'][5:])}월 · 전월 {c['prev']:.1f}%"])
-    if "LNS14000000" in mac:
-        c = mac["LNS14000000"]
-        macro.append(["미국 실업률", f"{c['value']:.1f}%", f"{int(c['date'][5:])}월 · 전월 {c['prev']:.1f}%"])
-    if "CES0000000001" in mac:
-        c = mac["CES0000000001"]
-        macro.append(["미국 일자리", f"{c['value'] / 10:+.1f}만개", f"{int(c['date'][5:])}월 · 전월 {c['prev'] / 10:+.1f}만개"])
+
+    def _sub(mc, fmt_prev):
+        """'11월 · 전월 3.0%'. 전월 값이 없으면(발표 누락·지연) 월만 적는다."""
+        head = f"{int(mc['date'][5:])}월"
+        return f"{head} · 전월 {fmt_prev(mc['prev'])}" if mc.get("prev") is not None else head
+
+    for _key, _label, _fmt_val, _fmt_prev in (("CUUR0000SA0", "미국 물가(CPI)", lambda v: f"{v:.1f}%", lambda v: f"{v:.1f}%"),
+                            ("CUUR0000SA0L1E", "근원 물가", lambda v: f"{v:.1f}%", lambda v: f"{v:.1f}%"),
+                            ("LNS14000000", "미국 실업률", lambda v: f"{v:.1f}%", lambda v: f"{v:.1f}%"),
+                            ("CES0000000001", "미국 일자리", lambda v: f"{v / 10:+.1f}만개", lambda v: f"{v / 10:+.1f}만개")):
+        _mc = mac.get(_key)
+        if _mc and _mc.get("value") is not None:
+            macro.append([_label, _fmt_val(_mc["value"]), _sub(_mc, _fmt_prev)])
     if man.get("fed_hi"):
         macro.append(["미국 기준금리", f"{man['fed_lo']:.2f}~{man['fed_hi']:.2f}%", f"{kday(man['fed_date'])} 결정"])
     if man.get("bok_rate"):
