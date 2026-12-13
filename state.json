@@ -933,6 +933,14 @@
    "repost": false,
    "media_id": "17909050125672396",
    "at": "2026-12-12 12:01:00"
+  },
+  {
+   "no": 38,
+   "slug": "etf-38",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18040362863910866",
+   "at": "2026-12-13 12:00:27"
   }
  ],
  "etf_published": [
@@ -972,7 +980,8 @@
   "381170",
   "QYLD",
   "229200",
-  "VTI"
+  "VTI",
+  "VT"
  ],
  "etf_reels": [
   "QQQ",
@@ -1006,7 +1015,8 @@
   "381170",
   "QYLD",
   "229200",
-  "VTI"
+  "VTI",
+  "VT"
  ],
  "income_published": [
   "PG",
