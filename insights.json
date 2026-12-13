@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-12 07:46:48 UTC",
+ "fetched_at": "2026-12-13 06:01:34 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 342,
+  "followers_count": 341,
   "follows_count": 260,
-  "media_count": 119,
+  "media_count": 120,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 294,
-      "end_time": "2026-12-10T08:00:00+0000"
+      "value": 57,
+      "end_time": "2026-12-11T08:00:00+0000"
      },
      {
-      "value": 54,
-      "end_time": "2026-12-11T08:00:00+0000"
+      "value": 148,
+      "end_time": "2026-12-12T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -33,11 +33,11 @@
     "values": [
      {
       "value": 0,
-      "end_time": "2026-12-10T08:00:00+0000"
+      "end_time": "2026-12-11T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-11T08:00:00+0000"
+      "end_time": "2026-12-12T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 3
+     "value": 1
     }
    },
    {
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 1
+     "value": 2
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 1
+     "value": 2
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 413
+     "value": 242
     }
    },
    {
@@ -104,12 +104,28 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 335
+     "value": 190
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "17909050125672396",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-12T12:00:52+0000",
+   "like_count": 0,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/Dg2QOi0BE-O/",
+   "title": "VTI, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 140,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 157,
+   "ig_reels_avg_watch_time": 3963
+  },
   {
    "id": "18122357272806036",
    "media_type": "VIDEO",
@@ -119,12 +135,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgzrbp6NtNa/",
    "title": "KODEX 코스닥150, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 52,
+   "reach": 63,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 62,
-   "ig_reels_avg_watch_time": 3991
+   "views": 71,
+   "ig_reels_avg_watch_time": 4359
   },
   {
    "id": "18109773596571003",
@@ -395,8 +411,8 @@
    "saved": 2,
    "shares": 0,
    "total_interactions": 3,
-   "views": 200,
-   "ig_reels_avg_watch_time": 5331
+   "views": 201,
+   "ig_reels_avg_watch_time": 5305
   },
   {
    "id": "18133775140869745",
@@ -407,12 +423,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DggtSAohdj2/",
    "title": "친구가 코인으로 벌었대서 저도 사고 싶었어요 😰",
-   "reach": 72,
+   "reach": 73,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 78,
-   "ig_reels_avg_watch_time": 2061
+   "views": 79,
+   "ig_reels_avg_watch_time": 2355
   },
   {
    "id": "18110012600644017",
@@ -953,8 +969,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 134,
-   "ig_reels_avg_watch_time": 4515
+   "views": 135,
+   "ig_reels_avg_watch_time": 4484
   },
   {
    "id": "17951949459362393",
@@ -1674,21 +1690,6 @@
    "shares": 0,
    "total_interactions": 5,
    "views": 33
-  },
-  {
-   "id": "18651655732010125",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-08T23:59:33+0000",
-   "like_count": 5,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/Dff_h1RD7Zn/",
-   "title": "국민연금만 믿고 계신가요? 🥚",
-   "reach": 13,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 5,
-   "views": 35
   }
  ]
 }
