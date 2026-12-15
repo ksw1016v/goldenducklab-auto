@@ -138,17 +138,19 @@ def post_reel(path, state_val, repost=False):
         return
     uid = IG_USER_ID
     extra = {"cover_url": f"out/{slug}/cover.jpg"} if has_cover else {"thumb_offset": "3500"}
-    # CDN이 방금 올린 영상을 아직 못 줄 때가 있어(컨테이너 ERROR) 1분 간격으로 3번까지 다시 시도
-    for attempt in range(3):
+    # CDN이 방금 올린 영상을 아직 못 줄 때가 있어(컨테이너 ERROR 2207076) 간격을 늘려 가며 5번까지 다시 시도
+    # (2026-12-15: 1분 간격 3번이 모두 실패했다가 몇 분 뒤 재시도에서 성공)
+    tries = 5
+    for attempt in range(tries):
         cid = create_media(uid, base, f"out/{slug}/reel.mp4", media_type="REELS", caption=ep["caption"], share_to_feed="true", **extra)
         try:
             wait_ready(cid, tries=72)
             break
         except SystemExit as ex:
-            print(f"::warning::릴스 준비 실패({attempt + 1}/3): {ex}")
-            if attempt == 2:
+            print(f"::warning::릴스 준비 실패({attempt + 1}/{tries}): {ex}")
+            if attempt == tries - 1:
                 raise
-            time.sleep(60)
+            time.sleep(60 * (attempt + 1))
     res = call("POST", f"{uid}/media_publish", creation_id=cid)
     print("릴스 게시 완료 media id:", res["id"])
     st = load_state()
