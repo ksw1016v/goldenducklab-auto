@@ -973,6 +973,14 @@
    "repost": false,
    "media_id": "18161928832525778",
    "at": "2026-12-15 03:09:59"
+  },
+  {
+   "no": 40,
+   "slug": "etf-40",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18422775622084245",
+   "at": "2026-12-15 12:06:47"
   }
  ],
  "etf_published": [
@@ -1014,7 +1022,8 @@
   "229200",
   "VTI",
   "VT",
-  "DIA"
+  "DIA",
+  "VIG"
  ],
  "etf_reels": [
   "QQQ",
@@ -1050,7 +1059,8 @@
   "229200",
   "VTI",
   "VT",
-  "DIA"
+  "DIA",
+  "VIG"
  ],
  "income_published": [
   "PG",
