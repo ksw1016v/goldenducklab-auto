@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-16 07:26:12 UTC",
+ "fetched_at": "2026-12-16 22:41:26 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 339,
-  "follows_count": 259,
-  "media_count": 127,
+  "followers_count": 340,
+  "follows_count": 260,
+  "media_count": 129,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 166,
-      "end_time": "2026-12-14T08:00:00+0000"
+      "value": 260,
+      "end_time": "2026-12-15T08:00:00+0000"
      },
      {
-      "value": 262,
-      "end_time": "2026-12-15T08:00:00+0000"
+      "value": 102,
+      "end_time": "2026-12-16T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -33,11 +33,11 @@
     "values": [
      {
       "value": 1,
-      "end_time": "2026-12-14T08:00:00+0000"
+      "end_time": "2026-12-15T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-15T08:00:00+0000"
+      "end_time": "2026-12-16T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 4
+     "value": 1
     }
    },
    {
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 0
+     "value": 1
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 0
+     "value": 2
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 526
+     "value": 432
     }
    },
    {
@@ -104,12 +104,44 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 400
+     "value": 355
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "18127334518948785",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-16T21:59:04+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhBn56SyDVH/",
+   "title": "원/달러 환율 1,350원 돌파 📈",
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 5,
+   "ig_reels_avg_watch_time": 660
+  },
+  {
+   "id": "18112145588257898",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-16T12:00:17+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhAjX7OKTf4/",
+   "title": "TLT, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 92,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 99,
+   "ig_reels_avg_watch_time": 3463
+  },
   {
    "id": "18031093748927308",
    "media_type": "VIDEO",
@@ -119,12 +151,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dg_DLCgv-qv/",
    "title": "코스닥 하루 새 3.7% 급등 📈",
-   "reach": 100,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 111,
-   "ig_reels_avg_watch_time": 19438
+   "views": 118,
+   "ig_reels_avg_watch_time": 18260
   },
   {
    "id": "18422775622084245",
@@ -135,12 +167,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/Dg9_UEdBJwq/",
    "title": "VIG, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 136,
+   "reach": 141,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 153,
-   "ig_reels_avg_watch_time": 4761
+   "views": 158,
+   "ig_reels_avg_watch_time": 4643
   },
   {
    "id": "18161928832525778",
@@ -231,12 +263,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dg2QOi0BE-O/",
    "title": "VTI, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 154,
+   "reach": 155,
    "saved": 1,
    "shares": 0,
    "total_interactions": 3,
-   "views": 171,
-   "ig_reels_avg_watch_time": 3931
+   "views": 172,
+   "ig_reels_avg_watch_time": 3915
   },
   {
    "id": "18122357272806036",
@@ -1662,38 +1694,6 @@
    "shares": 0,
    "total_interactions": 4,
    "views": 19
-  },
-  {
-   "id": "17977057677146534",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-09T21:58:34+0000",
-   "like_count": 5,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfiWbVxEr9c/",
-   "title": "코스피 하루 새 6.0% 급락 📉",
-   "reach": 131,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 5,
-   "views": 141,
-   "ig_reels_avg_watch_time": 2637
-  },
-  {
-   "id": "18358587508268003",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-09T12:00:42+0000",
-   "like_count": 2,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfhSAkUlaYS/",
-   "title": "TIGER 미국나스닥100, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 713,
-   "saved": 3,
-   "shares": 0,
-   "total_interactions": 5,
-   "views": 806,
-   "ig_reels_avg_watch_time": 6234
   }
  ]
 }
