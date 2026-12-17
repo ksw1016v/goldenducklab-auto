@@ -1021,6 +1021,14 @@
    "repost": false,
    "media_id": "18118207513865697",
    "at": "2026-12-17 12:20:46"
+  },
+  {
+   "no": 0,
+   "slug": "brief-20261217",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18088896794346823",
+   "at": "2026-12-17 22:01:10"
   }
  ],
  "etf_published": [
@@ -1174,7 +1182,8 @@
   "brief-month-20261214",
   "brief-20261214",
   "brief-20261215",
-  "brief-20261216"
+  "brief-20261216",
+  "brief-20261217"
  ],
  "quiz_dm_log": [
   {
