@@ -1053,6 +1053,14 @@
    "repost": false,
    "media_id": "18039599108883164",
    "at": "2026-12-18 21:59:34"
+  },
+  {
+   "no": 44,
+   "slug": "etf-44",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18099254909163425",
+   "at": "2026-12-19 12:00:24"
   }
  ],
  "etf_published": [
@@ -1098,7 +1106,8 @@
   "VIG",
   "TLT",
   "VYM",
-  "IWM"
+  "IWM",
+  "161510"
  ],
  "etf_reels": [
   "QQQ",
@@ -1138,7 +1147,8 @@
   "VIG",
   "TLT",
   "VYM",
-  "IWM"
+  "IWM",
+  "161510"
  ],
  "income_published": [
   "PG",
