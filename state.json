@@ -1085,6 +1085,14 @@
    "repost": false,
    "media_id": "17909955306673176",
    "at": "2026-12-20 21:59:42"
+  },
+  {
+   "no": 46,
+   "slug": "etf-46",
+   "type": "reel",
+   "repost": false,
+   "media_id": "17916696597572232",
+   "at": "2026-12-21 12:01:01"
   }
  ],
  "etf_published": [
@@ -1132,7 +1140,8 @@
   "VYM",
   "IWM",
   "161510",
-  "DGRO"
+  "DGRO",
+  "VUG"
  ],
  "etf_reels": [
   "QQQ",
@@ -1174,7 +1183,8 @@
   "VYM",
   "IWM",
   "161510",
-  "DGRO"
+  "DGRO",
+  "VUG"
  ],
  "income_published": [
   "PG",
