@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-21 22:42:07 UTC",
+ "fetched_at": "2026-12-22 20:55:06 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 336,
-  "follows_count": 259,
-  "media_count": 141,
+  "followers_count": 335,
+  "follows_count": 258,
+  "media_count": 143,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 308,
-      "end_time": "2026-12-20T08:00:00+0000"
+      "value": 188,
+      "end_time": "2026-12-21T08:00:00+0000"
      },
      {
-      "value": 139,
-      "end_time": "2026-12-21T08:00:00+0000"
+      "value": 144,
+      "end_time": "2026-12-22T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -33,11 +33,11 @@
     "values": [
      {
       "value": 0,
-      "end_time": "2026-12-20T08:00:00+0000"
+      "end_time": "2026-12-21T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-21T08:00:00+0000"
+      "end_time": "2026-12-22T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 1
+     "value": 0
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 503
+     "value": 373
     }
    },
    {
@@ -104,12 +104,44 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 453
+     "value": 328
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "18132479713899082",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-22T11:59:57+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhQAGbUSrH8/",
+   "title": "SCHG, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 116,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 123,
+   "ig_reels_avg_watch_time": 4758
+  },
+  {
+   "id": "18179218774491612",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-22T03:10:26+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhPDgwJhtQk/",
+   "title": "엄마 용돈 30만원 보내고 나니, 내 노후는 누가 챙기죠? 🥲",
+   "reach": 40,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 46,
+   "ig_reels_avg_watch_time": 4442
+  },
   {
    "id": "18168339082504509",
    "media_type": "VIDEO",
@@ -119,12 +151,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhOf7BZxl-f/",
    "title": "S&P 500 4일 연속 상승 📈",
-   "reach": 5,
+   "reach": 32,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 6,
-   "ig_reels_avg_watch_time": 3147
+   "views": 37,
+   "ig_reels_avg_watch_time": 2563
   },
   {
    "id": "17916696597572232",
@@ -135,12 +167,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhNbY-jBzaD/",
    "title": "VUG, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 109,
+   "reach": 128,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 118,
-   "ig_reels_avg_watch_time": 3132
+   "views": 138,
+   "ig_reels_avg_watch_time": 3464
   },
   {
    "id": "17909955306673176",
@@ -1669,37 +1701,6 @@
    "shares": 0,
    "total_interactions": 7,
    "views": 41
-  },
-  {
-   "id": "18077656382737530",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-12T03:08:38+0000",
-   "like_count": 7,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/DfoDij1FQ3S/",
-   "title": "신용카드랑 체크카드, 연말정산에선 뭐가 유리할까요? 🥚",
-   "reach": 14,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 7,
-   "views": 35
-  },
-  {
-   "id": "17971081539198138",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-11T21:59:53+0000",
-   "like_count": 6,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfngK-VlMaN/",
-   "title": "코스피 하루 새 4.4% 급등 📈",
-   "reach": 119,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 6,
-   "views": 134,
-   "ig_reels_avg_watch_time": 3028
   }
  ]
 }
