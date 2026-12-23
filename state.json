@@ -1125,6 +1125,14 @@
    "repost": false,
    "media_id": "17884214547633927",
    "at": "2026-12-22 22:00:19"
+  },
+  {
+   "no": 48,
+   "slug": "etf-48",
+   "type": "reel",
+   "repost": false,
+   "media_id": "17988617825903612",
+   "at": "2026-12-23 12:00:20"
   }
  ],
  "etf_published": [
@@ -1174,7 +1182,8 @@
   "161510",
   "DGRO",
   "VUG",
-  "SCHG"
+  "SCHG",
+  "HDV"
  ],
  "etf_reels": [
   "QQQ",
@@ -1218,7 +1227,8 @@
   "161510",
   "DGRO",
   "VUG",
-  "SCHG"
+  "SCHG",
+  "HDV"
  ],
  "income_published": [
   "PG",
