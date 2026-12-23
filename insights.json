@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-22 20:55:06 UTC",
+ "fetched_at": "2026-12-23 20:47:19 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 335,
-  "follows_count": 258,
-  "media_count": 143,
+  "followers_count": 333,
+  "follows_count": 256,
+  "media_count": 145,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 188,
-      "end_time": "2026-12-21T08:00:00+0000"
+      "value": 255,
+      "end_time": "2026-12-22T08:00:00+0000"
      },
      {
-      "value": 144,
-      "end_time": "2026-12-22T08:00:00+0000"
+      "value": 87,
+      "end_time": "2026-12-23T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -33,11 +33,11 @@
     "values": [
      {
       "value": 0,
-      "end_time": "2026-12-21T08:00:00+0000"
+      "end_time": "2026-12-22T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-22T08:00:00+0000"
+      "end_time": "2026-12-23T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 0
+     "value": 2
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 373
+     "value": 370
     }
    },
    {
@@ -104,12 +104,44 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 328
+     "value": 343
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "17988617825903612",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-23T12:00:12+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhSk71mOeND/",
+   "title": "HDV, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 82,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "views": 90,
+   "ig_reels_avg_watch_time": 3127
+  },
+  {
+   "id": "17884214547633927",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-22T22:00:12+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhREzd7A8HZ/",
+   "title": "반도체지수 하루 새 4.6% 급락 📉",
+   "reach": 38,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 38,
+   "ig_reels_avg_watch_time": 1865
+  },
   {
    "id": "18132479713899082",
    "media_type": "VIDEO",
@@ -119,12 +151,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhQAGbUSrH8/",
    "title": "SCHG, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 116,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 123,
-   "ig_reels_avg_watch_time": 4758
+   "views": 133,
+   "ig_reels_avg_watch_time": 4682
   },
   {
    "id": "18179218774491612",
@@ -135,12 +167,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhPDgwJhtQk/",
    "title": "엄마 용돈 30만원 보내고 나니, 내 노후는 누가 챙기죠? 🥲",
-   "reach": 40,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 46,
-   "ig_reels_avg_watch_time": 4442
+   "views": 119,
+   "ig_reels_avg_watch_time": 5176
   },
   {
    "id": "18168339082504509",
@@ -151,12 +183,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhOf7BZxl-f/",
    "title": "S&P 500 4일 연속 상승 📈",
-   "reach": 32,
+   "reach": 36,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 37,
-   "ig_reels_avg_watch_time": 2563
+   "views": 41,
+   "ig_reels_avg_watch_time": 2617
   },
   {
    "id": "17916696597572232",
@@ -235,8 +267,8 @@
    "saved": 1,
    "shares": 0,
    "total_interactions": 5,
-   "views": 338,
-   "ig_reels_avg_watch_time": 6129
+   "views": 339,
+   "ig_reels_avg_watch_time": 6113
   },
   {
    "id": "18039599108883164",
@@ -707,14 +739,14 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-06T11:59:38+0000",
-   "like_count": 2,
+   "like_count": 1,
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DgmzW96t_iw/",
    "title": "JEPI, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
    "reach": 1057,
    "saved": 2,
    "shares": 1,
-   "total_interactions": 5,
+   "total_interactions": 4,
    "views": 1166,
    "ig_reels_avg_watch_time": 6168
   },
@@ -1178,7 +1210,7 @@
    "shares": 0,
    "total_interactions": 3,
    "views": 156,
-   "ig_reels_avg_watch_time": 4948
+   "ig_reels_avg_watch_time": 5091
   },
   {
    "id": "18093921998301574",
@@ -1670,37 +1702,6 @@
    "total_interactions": 9,
    "views": 163,
    "ig_reels_avg_watch_time": 4236
-  },
-  {
-   "id": "18121758550999560",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-12T12:21:23+0000",
-   "like_count": 6,
-   "comments_count": 2,
-   "permalink": "https://www.instagram.com/reel/DfpCu0_itvT/",
-   "title": "JEPQ로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 281,
-   "saved": 1,
-   "shares": 9,
-   "total_interactions": 18,
-   "views": 319,
-   "ig_reels_avg_watch_time": 6375
-  },
-  {
-   "id": "18116057414615269",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-12T12:00:41+0000",
-   "like_count": 5,
-   "comments_count": 2,
-   "permalink": "https://www.instagram.com/p/DfpAcNwjbT6/",
-   "title": "JEPQ로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 17,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 7,
-   "views": 41
   }
  ]
 }
