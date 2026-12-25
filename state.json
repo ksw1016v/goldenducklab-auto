@@ -1173,6 +1173,14 @@
    "repost": false,
    "media_id": "17996630102862475",
    "at": "2026-12-25 03:11:02"
+  },
+  {
+   "no": 50,
+   "slug": "etf-50",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18142130662656632",
+   "at": "2026-12-25 12:00:40"
   }
  ],
  "etf_published": [
@@ -1224,7 +1232,8 @@
   "VUG",
   "SCHG",
   "HDV",
-  "XLF"
+  "XLF",
+  "XLV"
  ],
  "etf_reels": [
   "QQQ",
@@ -1270,7 +1279,8 @@
   "VUG",
   "SCHG",
   "HDV",
-  "XLF"
+  "XLF",
+  "XLV"
  ],
  "income_published": [
   "PG",
