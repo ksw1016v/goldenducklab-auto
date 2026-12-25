@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24 20:44:32 UTC",
+ "fetched_at": "2026-12-25 20:39:59 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 335,
+  "followers_count": 333,
   "follows_count": 257,
-  "media_count": 148,
+  "media_count": 151,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 124,
-      "end_time": "2026-12-23T08:00:00+0000"
+      "value": 271,
+      "end_time": "2026-12-24T08:00:00+0000"
      },
      {
-      "value": 131,
-      "end_time": "2026-12-24T08:00:00+0000"
+      "value": 136,
+      "end_time": "2026-12-25T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -33,11 +33,11 @@
     "values": [
      {
       "value": 1,
-      "end_time": "2026-12-23T08:00:00+0000"
+      "end_time": "2026-12-24T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-24T08:00:00+0000"
+      "end_time": "2026-12-25T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 1
+     "value": 2
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 4
+     "value": 5
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 297
+     "value": 488
     }
    },
    {
@@ -104,12 +104,60 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 251
+     "value": 406
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "18142130662656632",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-25T12:00:31+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhXuhmxq_CH/",
+   "title": "XLV, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 100,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 3,
+   "views": 109,
+   "ig_reels_avg_watch_time": 3064
+  },
+  {
+   "id": "17996630102862475",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-25T03:10:54+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhWx8nqOr1s/",
+   "title": "이직까지 두 달, 마지막 월급을 다 쓰고 나니 비상금이 0원이에요 😱",
+   "reach": 100,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 111,
+   "ig_reels_avg_watch_time": 1607
+  },
+  {
+   "id": "18137780644749019",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-24T21:59:47+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhWOWJHN4Ux/",
+   "title": "VIX 공포지수 한 달 새 -44% 📉",
+   "reach": 47,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 50,
+   "ig_reels_avg_watch_time": 2625
+  },
   {
    "id": "18224930248343766",
    "media_type": "VIDEO",
@@ -119,12 +167,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhVMCV4s-Rc/",
    "title": "존슨앤드존슨으로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 24,
+   "reach": 69,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 26,
-   "ig_reels_avg_watch_time": 1385
+   "views": 78,
+   "ig_reels_avg_watch_time": 4169
   },
   {
    "id": "17906046048387023",
@@ -135,12 +183,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhVJrW3Krnf/",
    "title": "XLF, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 104,
+   "reach": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 117,
-   "ig_reels_avg_watch_time": 1962
+   "views": 119,
+   "ig_reels_avg_watch_time": 1967
   },
   {
    "id": "18082810175771330",
@@ -151,12 +199,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhTpd6XzLYN/",
    "title": "코스피 5,200 돌파 📈",
-   "reach": 20,
+   "reach": 21,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 20,
-   "ig_reels_avg_watch_time": 1515
+   "views": 21,
+   "ig_reels_avg_watch_time": 1469
   },
   {
    "id": "17988617825903612",
@@ -167,12 +215,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhSk71mOeND/",
    "title": "HDV, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 109,
+   "reach": 110,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "views": 120,
-   "ig_reels_avg_watch_time": 3762
+   "views": 121,
+   "ig_reels_avg_watch_time": 3750
   },
   {
    "id": "17884214547633927",
@@ -311,12 +359,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhIRucpSXzE/",
    "title": "PLUS 고배당주, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 298,
+   "reach": 299,
    "saved": 1,
    "shares": 0,
    "total_interactions": 5,
-   "views": 339,
-   "ig_reels_avg_watch_time": 6113
+   "views": 340,
+   "ig_reels_avg_watch_time": 6098
   },
   {
    "id": "18039599108883164",
@@ -407,12 +455,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhDIJrPQCjX/",
    "title": "VYM, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 184,
+   "reach": 185,
    "saved": 3,
    "shares": 0,
    "total_interactions": 5,
-   "views": 204,
-   "ig_reels_avg_watch_time": 7204
+   "views": 205,
+   "ig_reels_avg_watch_time": 7314
   },
   {
    "id": "18127334518948785",
@@ -1655,53 +1703,6 @@
    "shares": 0,
    "total_interactions": 4,
    "views": 34
-  },
-  {
-   "id": "17866478655694218",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-13T22:00:25+0000",
-   "like_count": 6,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfspyWQlG7Y/",
-   "title": "반도체지수 하루 새 3.4% 급락 📉",
-   "reach": 131,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 6,
-   "views": 139,
-   "ig_reels_avg_watch_time": 2494
-  },
-  {
-   "id": "17994033135060357",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-13T12:00:35+0000",
-   "like_count": 3,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/DfrlLL9kQTS/",
-   "title": "ETF 하나로 매달 10만원 배당, 가능할까요? 🥚",
-   "reach": 126,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "views": 139,
-   "ig_reels_avg_watch_time": 2904
-  },
-  {
-   "id": "18110613125257914",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "timestamp": "2026-11-13T11:59:49+0000",
-   "like_count": 3,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/p/DfrlIi8jXxD/",
-   "title": "ETF 하나로 매달 10만원 배당, 가능할까요? 🥚",
-   "reach": 15,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 3,
-   "views": 26
   }
  ]
 }
