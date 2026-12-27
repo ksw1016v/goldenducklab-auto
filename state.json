@@ -1197,6 +1197,14 @@
    "repost": false,
    "media_id": "18510970249103691",
    "at": "2026-12-26 22:00:05"
+  },
+  {
+   "no": 52,
+   "slug": "etf-52",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18135913244298813",
+   "at": "2026-12-27 12:00:22"
   }
  ],
  "etf_published": [
@@ -1250,7 +1258,8 @@
   "HDV",
   "XLF",
   "XLV",
-  "NOBL"
+  "NOBL",
+  "XLE"
  ],
  "etf_reels": [
   "QQQ",
@@ -1298,7 +1307,8 @@
   "HDV",
   "XLF",
   "XLV",
-  "NOBL"
+  "NOBL",
+  "XLE"
  ],
  "income_published": [
   "PG",
