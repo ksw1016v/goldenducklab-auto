@@ -15,6 +15,8 @@ from etf.special_reel import scenes_special, cover_special
 from quiz.quiz_reel import scenes_quiz, cover_quiz
 from story.story_reel import scenes_story, cover_story
 from grid.grid_reel import scenes_grid, cover_grid
+from etf.hook_reel import scenes_hook, cover_hook, HOOK_CSS
+import hook.hook_reel as hookep
 
 ROOT = pathlib.Path(__file__).parent
 W, H, FPS = 1080, 1920, 30
@@ -84,10 +86,36 @@ INCOME_REEL = """
 """
 
 
+def is_hook(ep):
+    """후킹편(kind=hook)은 항상 14초 후킹형. ETF 황금알은 HOOK=1 일 때만 후킹형(아직 시험 중)."""
+    if ep.get("kind") == "hook":
+        return True
+    return not ep.get("kind") and ep.get("theme") == "etf" and os.environ.get("HOOK", "0") == "1"
+
+
+def add_hits(path, times, sr=48000):
+    """장면이 바뀌는 순간마다 '쿵' + 짧은 휙 소리를 배경음에 더한다."""
+    with wave.open(str(path), "rb") as w:
+        a = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").reshape(-1, 2).astype(float) / 32767
+    L = int(0.35 * sr); t = np.arange(L) / sr
+    hit = np.sin(2 * np.pi * (40 + 90 * np.exp(-t * 25)) * t) * np.exp(-t * 9) * 0.9
+    hit += np.random.default_rng(1).standard_normal(L) * np.exp(-t * 40) * 0.25
+    for x in times:
+        p = int(x * sr)
+        if p + L < len(a):
+            a[p:p + L] += hit[:, None]
+    a = a / (np.max(np.abs(a)) + 1e-9) * 0.8
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((a * 32767).astype("<i2").tobytes())
+
+
 def page(ep, inner, dur):
     theme = THEMES.get(ep.get("theme", ""), "")
     extra = {"etf": ETF_REEL, "income": INCOME_REEL, "brief": BRIEF_REEL}.get(ep.get("theme"), "")
-    tag = ("골든튠" if ep.get("kind") == "story" else "20년 바둑판" if ep.get("kind") == "grid" else f"{ep['series']} · {kday(ep['date_us'])}" if ep.get("kind") == "brief"
+    if is_hook(ep):
+        extra += HOOK_CSS + (hookep.EXTRA_CSS if ep.get("kind") == "hook" else "")
+    tag = ("골든덕 연구소" if ep.get("kind") == "hook" else "골든튠" if ep.get("kind") == "story" else "20년 바둑판" if ep.get("kind") == "grid" else f"{ep['series']} · {kday(ep['date_us'])}" if ep.get("kind") == "brief"
            else f"{ep['series']} · 특별편" if ep.get("special_id") else f"{ep['series']} #{ep['no']:02d}")
     return f"""<html><head><meta charset="utf-8"><style>{CSS}{theme}{REEL_CSS}{extra}</style>{ANIM_JS}</head><body data-dur="{dur}">
 <div class="frame"><div class="top"><span class="tag">{esc(tag)}</span><span class="page"></span></div>{inner}
@@ -194,12 +222,22 @@ def build(path):
     out_dir.mkdir(parents=True, exist_ok=True)
     kind = ep.get("kind")
     income = kind == "income"
-    sc = {"income": scenes_income, "brief": scenes_brief, "special_calendar": scenes_special, "quiz": scenes_quiz, "story": scenes_story, "grid": scenes_grid}.get(kind, scenes)(ep)
+    sc = {"income": scenes_income, "brief": scenes_brief, "special_calendar": scenes_special, "quiz": scenes_quiz, "story": scenes_story, "grid": scenes_grid}.get(kind, scenes)(ep) if kind != "hook" else None
     cov = {"income": cover_income, "brief": cover_brief, "special_calendar": cover_special, "quiz": cover_quiz, "story": cover_story, "grid": cover_grid}.get(kind, cover)
+    if ep.get("kind") == "hook":
+        sc, cov = hookep.scenes_hook(ep), hookep.cover_hook
+    elif is_hook(ep):
+        sc, cov = scenes_hook(ep), cover_hook
     total = sum(d for _, d in sc)
     with tempfile.TemporaryDirectory() as td:
         td = pathlib.Path(td)
         (__import__("toon_reel").playful_music if kind == "story" else music_tense if kind == "quiz" and ep.get("qtype") != "gift" else music)(td / "bgm.wav", total + 0.2)
+        if is_hook(ep):
+            music_tense(td / "bgm.wav", total + 0.2)
+            cuts, x = [0.0], 0.0
+            for _, d in sc[:-1]:
+                x += d; cuts.append(x)
+            add_hits(td / "bgm.wav", cuts + [1.45, sc[0][1] + sc[1][1] + 1.7])
         enc = subprocess.Popen([FFMPEG, "-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-",
                                 "-i", str(td / "bgm.wav"), "-map", "0:v", "-map", "1:a",
                                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),

@@ -1,0 +1,15 @@
+{
+ "A 기존 34초형 (VEA) - 기준점":          {"first":0.15,"shock":0.3,"emo":{},"name":"VEA","len":34,"scenes":8,"tease":0,"voice":0,"save":0.45,"debate":0,"target":"invest"},
+ "연말 마감: 연금저축·IRP 넣으면 최대 148만원 환급": {"first":0.85,"shock":0.6,"emo":{"손해":0.9},"name":"연금저축","len":14,"scenes":5,"tease":1,"voice":0,"save":0.9,"debate":0.3,"target":"all","timely":0.9},
+ "하루 커피값(4,500원)을 S&P500에 20년":   {"first":0.8,"shock":0.8,"emo":{"fomo":0.6,"공감":0.5},"name":"커피","len":14,"scenes":5,"tease":1,"voice":0,"save":0.6,"debate":0.2,"target":"all"},
+ "코스피 5,200 돌파: 10년 전 KODEX200에 매달 10만원": {"first":0.8,"shock":0.6,"emo":{"fomo":0.7},"name":"코스피","len":14,"scenes":5,"tease":1,"voice":0,"save":0.5,"debate":0.4,"target":"all","timely":0.6},
+ "적금파 vs 주식파 (월 30만원 10년)":     {"first":0.8,"shock":0.5,"emo":{"fomo":0.5},"name":"적금","len":13,"scenes":5,"tease":1,"voice":0,"save":0.35,"debate":1.0,"target":"all"},
+ "2027 최저임금 월 223만원, 배당으로 받으려면?": {"first":0.8,"shock":0.7,"emo":{"공감":0.5,"fomo":0.4},"name":"최저임금","len":14,"scenes":5,"tease":1,"voice":0,"save":0.6,"debate":0.5,"target":"all","timely":0.5},
+ "2027 월세 공제 최대 238만원 (한도 1,400만원)": {"first":0.8,"shock":0.5,"emo":{"손해":0.6},"name":"월세","len":13,"scenes":5,"tease":1,"voice":0,"save":0.8,"debate":0.1,"target":"all","timely":0.5},
+ "2027 생산적금융 ISA: 배당 세금 0원":       {"first":0.7,"shock":0.4,"emo":{"손해":0.5},"name":"ISA","len":14,"scenes":5,"tease":1,"voice":0,"save":0.8,"debate":0.2,"target":"invest","timely":0.4},
+ "JEPI로 월 100만원 받으려면 얼마?":       {"first":0.8,"shock":0.6,"emo":{"fomo":0.5},"name":"JEPI","len":14,"scenes":5,"tease":1,"voice":0,"save":0.7,"debate":0.3,"target":"invest"},
+ "SCHD로 월 100만원 받으려면 얼마?":       {"first":0.8,"shock":0.6,"emo":{"fomo":0.5},"name":"SCHD","len":14,"scenes":5,"tease":1,"voice":0,"save":0.7,"debate":0.3,"target":"invest"},
+ "2008년에 판 사람 vs 버틴 사람":          {"first":0.75,"shock":0.7,"emo":{"공포":0.8},"name":"2008","len":15,"scenes":5,"tease":1,"voice":0,"save":0.55,"debate":0.5,"target":"invest"},
+ "월급일기: 리볼빙 150만원의 1년 뒤":        {"first":0.75,"shock":0.5,"emo":{"공포":0.6,"공감":0.8},"name":"리볼빙","len":15,"scenes":5,"tease":1,"voice":0,"save":0.5,"debate":0.3,"target":"debt"},
+ "SMH 1,200만→7,189만원 (큰 숫자·낯선 이름)": {"first":0.8,"shock":1.0,"emo":{"fomo":0.8},"name":"SMH","len":14,"scenes":5,"tease":1,"voice":0,"save":0.45,"debate":0.2,"target":"invest"}
+}
