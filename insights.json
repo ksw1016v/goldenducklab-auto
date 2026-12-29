@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-29 12:26:34 UTC",
+ "fetched_at": "2026-12-29 21:53:21 UTC",
  "account": {
   "id": "17841465585453824",
   "followers_count": 329,
-  "follows_count": 257,
-  "media_count": 159,
+  "follows_count": 258,
+  "media_count": 160,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -19,7 +19,7 @@
       "end_time": "2026-12-28T08:00:00+0000"
      },
      {
-      "value": 6,
+      "value": 180,
       "end_time": "2026-12-29T08:00:00+0000"
      }
     ],
@@ -32,7 +32,7 @@
     "period": "day",
     "values": [
      {
-      "value": 0,
+      "value": 1,
       "end_time": "2026-12-28T08:00:00+0000"
      },
      {
@@ -74,7 +74,7 @@
     "title": "참여한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠에 반응을 보인 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함되며, 반응에는 좋아요, 저장, 댓글, 공유 또는 답장 등의 활동이 포함됩니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 2
+     "value": 3
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 4
+     "value": 5
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 298
+     "value": 496
     }
    },
    {
@@ -104,12 +104,28 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 251
+     "value": 414
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "18113894459261129",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-29T13:04:19+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhiJCwyps5C/",
+   "title": "올해 안 넣으면 최대 148만원을 못 돌려받아요 ⚠️",
+   "reach": 110,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "views": 118,
+   "ig_reels_avg_watch_time": 1517
+  },
   {
    "id": "18174660313413979",
    "media_type": "VIDEO",
@@ -119,12 +135,12 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhiBtOWhi5t/",
    "title": "VEA, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 1,
+   "reach": 69,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "views": 15,
-   "ig_reels_avg_watch_time": 1844
+   "views": 83,
+   "ig_reels_avg_watch_time": 3652
   },
   {
    "id": "18120659498131249",
@@ -1691,22 +1707,6 @@
    "total_interactions": 3,
    "views": 160,
    "ig_reels_avg_watch_time": 3701
-  },
-  {
-   "id": "17947288725385708",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-17T21:59:52+0000",
-   "like_count": 4,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/Df288gwjrkc/",
-   "title": "코스피 하루 새 3.6% 급락 📉",
-   "reach": 109,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "views": 115,
-   "ig_reels_avg_watch_time": 1827
   }
  ]
 }
