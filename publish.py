@@ -81,6 +81,20 @@ def create_media(uid, base, rel, **params):
     raise last
 
 
+def warm(url, tries=4):
+    """CDN이 새 파일을 처음 가져오는 데 오래 걸리면 인스타가 받다가 포기한다(2207076).
+    올리기 전에 직접 끝까지 내려받아 CDN에 먼저 올려 둔다."""
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r:
+                n = len(r.read())
+            print(f"CDN 준비 완료 {url.rsplit('/', 1)[-1]} {n:,} bytes")
+            return
+        except Exception as ex:
+            print(f"::warning::CDN 미리 받기 실패({i + 1}/{tries}): {ex}")
+            time.sleep(10 * (i + 1))
+
+
 def wait_ready(cid, tries=30):
     for _ in range(tries):
         r = call("GET", cid, fields="status_code,status")
@@ -140,6 +154,9 @@ def post_reel(path, state_val, repost=False):
     extra = {"cover_url": f"out/{slug}/cover.jpg"} if has_cover else {"thumb_offset": "3500"}
     # CDN이 방금 올린 영상을 아직 못 줄 때가 있어(컨테이너 ERROR 2207076) 간격을 늘려 가며 5번까지 다시 시도
     # (2026-12-15: 1분 간격 3번이 모두 실패했다가 몇 분 뒤 재시도에서 성공)
+    warm(video)
+    if has_cover:
+        warm(cover)
     tries = 5
     for attempt in range(tries):
         cid = create_media(uid, base, f"out/{slug}/reel.mp4", media_type="REELS", caption=ep["caption"], share_to_feed="true", **extra)
