@@ -1269,6 +1269,14 @@
    "repost": false,
    "media_id": "18052720349830542",
    "at": "2026-12-30 03:08:34"
+  },
+  {
+   "no": 55,
+   "slug": "etf-55",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18118328303266669",
+   "at": "2026-12-30 12:00:35"
   }
  ],
  "etf_published": [
@@ -1325,7 +1333,8 @@
   "NOBL",
   "XLE",
   "132030",
-  "VEA"
+  "VEA",
+  "VWO"
  ],
  "etf_reels": [
   "QQQ",
@@ -1376,7 +1385,8 @@
   "NOBL",
   "XLE",
   "132030",
-  "VEA"
+  "VEA",
+  "VWO"
  ],
  "income_published": [
   "PG",
