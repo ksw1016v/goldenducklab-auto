@@ -1285,6 +1285,14 @@
    "repost": false,
    "media_id": "18116451620229452",
    "at": "2026-12-30 22:00:17"
+  },
+  {
+   "no": 56,
+   "slug": "etf-56",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18671990866036567",
+   "at": "2026-12-31 12:00:10"
   }
  ],
  "etf_published": [
@@ -1342,7 +1350,8 @@
   "XLE",
   "132030",
   "VEA",
-  "VWO"
+  "VWO",
+  "368590"
  ],
  "etf_reels": [
   "QQQ",
@@ -1394,7 +1403,8 @@
   "XLE",
   "132030",
   "VEA",
-  "VWO"
+  "VWO",
+  "368590"
  ],
  "income_published": [
   "PG",
