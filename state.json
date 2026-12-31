@@ -1293,6 +1293,14 @@
    "repost": false,
    "media_id": "18671990866036567",
    "at": "2026-12-31 12:00:10"
+  },
+  {
+   "no": 12,
+   "slug": "inc-12",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18155210182612569",
+   "at": "2026-12-31 12:20:55"
   }
  ],
  "etf_published": [
@@ -1417,7 +1425,8 @@
   "MSFT",
   "AVGO",
   "QYLD",
-  "JNJ"
+  "JNJ",
+  "MCD"
  ],
  "income_reels": [
   "PG",
@@ -1430,7 +1439,8 @@
   "MSFT",
   "AVGO",
   "QYLD",
-  "JNJ"
+  "JNJ",
+  "MCD"
  ],
  "toon_published": [
   "toon-00",
