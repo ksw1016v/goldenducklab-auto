@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-30 21:29:58 UTC",
+ "fetched_at": "2026-12-31 21:28:55 UTC",
  "account": {
   "id": "17841465585453824",
-  "followers_count": 330,
-  "follows_count": 257,
-  "media_count": 163,
+  "followers_count": 331,
+  "follows_count": 258,
+  "media_count": 166,
   "username": "golden_duck_lab"
  },
  "account_daily": {
@@ -15,12 +15,12 @@
     "period": "day",
     "values": [
      {
-      "value": 330,
-      "end_time": "2026-12-29T08:00:00+0000"
+      "value": 149,
+      "end_time": "2026-12-30T08:00:00+0000"
      },
      {
-      "value": 120,
-      "end_time": "2026-12-30T08:00:00+0000"
+      "value": 133,
+      "end_time": "2026-12-31T08:00:00+0000"
      }
     ],
     "title": "도달",
@@ -32,12 +32,12 @@
     "period": "day",
     "values": [
      {
-      "value": 1,
-      "end_time": "2026-12-29T08:00:00+0000"
+      "value": 2,
+      "end_time": "2026-12-30T08:00:00+0000"
      },
      {
       "value": 0,
-      "end_time": "2026-12-30T08:00:00+0000"
+      "end_time": "2026-12-31T08:00:00+0000"
      }
     ],
     "title": "팔로워 수",
@@ -54,7 +54,7 @@
     "title": "프로필 방문",
     "description": "사람들이 회원님의 프로필을 방문한 횟수.",
     "total_value": {
-     "value": 2
+     "value": 1
     }
    },
    {
@@ -84,7 +84,7 @@
     "title": "콘텐츠 상호 작용",
     "description": "홍보 콘텐츠의 모든 반응을 포함하여 게시물 반응, 스토리 반응, 릴스 반응, 동영상 반응 및 라이브 방송 반응의 총 수.",
     "total_value": {
-     "value": 4
+     "value": 6
     }
    },
    {
@@ -94,7 +94,7 @@
     "title": "조회수",
     "description": "콘텐츠가 재생되거나 표시된 횟수. 콘텐츠에는 릴스, 게시물, 스토리가 포함됩니다.",
     "total_value": {
-     "value": 526
+     "value": 313
     }
    },
    {
@@ -104,12 +104,60 @@
     "title": "도달한 계정",
     "description": "광고를 포함하여 회원님의 콘텐츠를 1회 이상 조회한 고유 계정 수. 콘텐츠에는 게시물, 스토리, 릴스, 동영상 및 라이브 방송이 포함됩니다. 도달은 같은 계정에서 콘텐츠를 여러 번 본 횟수까지 집계하는 노출과는 다른 개념입니다. 이 지표는 추산치이며 개발 중입니다.",
     "total_value": {
-     "value": 441
+     "value": 280
     }
    }
   ]
  },
  "media": [
+  {
+   "id": "18155210182612569",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-31T12:20:47+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhnNo2uzjP5/",
+   "title": "맥도날드로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
+   "reach": 34,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 35,
+   "ig_reels_avg_watch_time": 2422
+  },
+  {
+   "id": "18671990866036567",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-31T12:00:02+0000",
+   "like_count": 2,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhnLRTdiVcG/",
+   "title": "RISE 미국나스닥100, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
+   "reach": 103,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "views": 108,
+   "ig_reels_avg_watch_time": 3359
+  },
+  {
+   "id": "18116451620229452",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-30T22:00:09+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhlrKMQh1vf/",
+   "title": "코스닥 하루 새 3.3% 급등 📈",
+   "reach": 34,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "views": 37,
+   "ig_reels_avg_watch_time": 1789
+  },
   {
    "id": "18118328303266669",
    "media_type": "VIDEO",
@@ -119,12 +167,12 @@
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/Dhkmhvxh4VT/",
    "title": "VWO, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 106,
+   "reach": 107,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "views": 113,
-   "ig_reels_avg_watch_time": 3193
+   "views": 114,
+   "ig_reels_avg_watch_time": 3168
   },
   {
    "id": "18052720349830542",
@@ -195,14 +243,14 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-12-29T03:11:15+0000",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 1,
    "permalink": "https://www.instagram.com/reel/DhhFKv7Br8j/",
    "title": "청약통장 5년째 600만원, 당첨은 꿈도 안 꾸는데 깨서 투자할까요? 🤔",
    "reach": 105,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "views": 118,
    "ig_reels_avg_watch_time": 4240
   },
@@ -939,8 +987,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "views": 128,
-   "ig_reels_avg_watch_time": 5036
+   "views": 129,
+   "ig_reels_avg_watch_time": 4996
   },
   {
    "id": "17970436287238431",
@@ -1659,54 +1707,6 @@
    "total_interactions": 2,
    "views": 135,
    "ig_reels_avg_watch_time": 4484
-  },
-  {
-   "id": "17951949459362393",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-19T21:59:34+0000",
-   "like_count": 3,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/Df8GfnKDFbv/",
-   "title": "VIX 공포지수 한 달 새 +64% 📈",
-   "reach": 120,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 3,
-   "views": 137,
-   "ig_reels_avg_watch_time": 4308
-  },
-  {
-   "id": "17927905323442103",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-19T12:21:05+0000",
-   "like_count": 1,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/Df7ERg1jr1j/",
-   "title": "리얼티인컴으로 매달 100만원 받으려면 얼마가 필요할까요? 🥚",
-   "reach": 122,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "views": 129,
-   "ig_reels_avg_watch_time": 2235
-  },
-  {
-   "id": "18115298492169101",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "timestamp": "2026-11-19T11:59:59+0000",
-   "like_count": 1,
-   "comments_count": 0,
-   "permalink": "https://www.instagram.com/reel/Df7B4vNEk2S/",
-   "title": "KODEX 200, 매달 꾸준히 모았다면 지금 얼마일까요? 🥚",
-   "reach": 127,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 2,
-   "views": 134,
-   "ig_reels_avg_watch_time": 3440
   }
  ]
 }
