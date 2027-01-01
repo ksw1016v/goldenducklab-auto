@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-01 19:10 UTC",
-  "fx_last_krw_per_usd": 1326.75,
+  "generated_at": "2027-01-01 09:42 UTC",
+  "fx_last_krw_per_usd": 1326.8,
   "rules": {
    "min_years": 10,
    "max_payout": 80,
@@ -31,11 +31,11 @@
    "invests": "의약품·의료기기",
    "desc": "60년 넘게 배당을 늘려온 글로벌 헬스케어 기업",
    "yahoo_name": "Johnson & Johnson",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 268.56,
+   "price": 257.09,
    "ttm_div": 5.32,
-   "yield_pct": 1.98,
+   "yield_pct": 2.07,
    "freq": "분기",
    "pay_months": [
     2,
@@ -50,10 +50,10 @@
    "div_growth_5y_pct": 27.0,
    "payout_pct": 80.1,
    "debt_equity_pct": 54.8,
-   "market_cap": 646507266048.0,
+   "market_cap": 618895376384.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 18.9,
+   "vol_3y_pct": 19.0,
    "mdd_5y_pct": -23.6,
    "risk": "낮음",
    "checks": [
@@ -83,7 +83,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$647B",
+     "value": "$619B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -101,15 +101,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.0%",
+     "value": "2.1%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 302887215,
-   "need_100": 605774431,
-   "need_300": 1817323292,
+   "need_50": 289951124,
+   "need_100": 579902247,
+   "need_300": 1739706742,
    "status": "ok"
   },
   {
@@ -121,11 +121,11 @@
    "invests": "생활용품(세제·면도기·기저귀)",
    "desc": "세제·생활용품으로 경기와 상관없이 꾸준히 버는 기업",
    "yahoo_name": "The Procter & Gamble Company",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 171.45,
+   "price": 172.63,
    "ttm_div": 4.324,
-   "yield_pct": 2.52,
+   "yield_pct": 2.5,
    "freq": "분기",
    "pay_months": [
     1,
@@ -140,10 +140,10 @@
    "div_growth_5y_pct": 27.1,
    "payout_pct": 64.6,
    "debt_equity_pct": 70.3,
-   "market_cap": 397372325888.0,
+   "market_cap": 400118906880.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 18.5,
+   "vol_3y_pct": 18.3,
    "mdd_5y_pct": -24.6,
    "risk": "낮음",
    "checks": [
@@ -173,13 +173,13 @@
     },
     {
      "name": "시가총액",
-     "value": "$397B",
+     "value": "$400B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
     {
      "name": "변동성(3년)",
-     "value": "연 19%",
+     "value": "연 18%",
      "ok": true,
      "rule": "35% 이하"
     },
@@ -197,9 +197,9 @@
     }
    ],
    "pass": true,
-   "need_50": 237897790,
-   "need_100": 475795580,
-   "need_300": 1427386740,
+   "need_50": 239542097,
+   "need_100": 479084195,
+   "need_300": 1437252585,
    "status": "ok"
   },
   {
@@ -211,25 +211,26 @@
    "invests": "음료",
    "desc": "전 세계에서 음료를 팔며 60년 넘게 배당을 늘려온 기업",
    "yahoo_name": "The Coca-Cola Company",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 94.14,
-   "ttm_div": 1.59,
-   "yield_pct": 1.69,
+   "price": 93.24,
+   "ttm_div": 2.12,
+   "yield_pct": 2.27,
    "freq": "분기",
    "pay_months": [
     3,
     6,
-    9
+    9,
+    12
    ],
-   "pay_count": 3,
+   "pay_count": 4,
    "years_paid": 64,
    "cut_5y": false,
    "div_5y_ago": 1.68,
-   "div_growth_5y_pct": -5.4,
+   "div_growth_5y_pct": 26.2,
    "payout_pct": 62.0,
    "debt_equity_pct": 107.4,
-   "market_cap": 404959592448.0,
+   "market_cap": 401109352448.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 16.8,
@@ -262,7 +263,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$405B",
+     "value": "$401B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -280,15 +281,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.7%",
+     "value": "2.3%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 355226423,
-   "need_100": 710452846,
-   "need_300": 2131358539,
+   "need_50": 263886786,
+   "need_100": 527773573,
+   "need_300": 1583320718,
    "status": "ok"
   },
   {
@@ -300,11 +301,11 @@
    "invests": "음료·스낵",
    "desc": "음료와 스낵을 함께 파는 식음료 기업",
    "yahoo_name": "PepsiCo, Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1972-06-01",
-   "price": 140.69,
-   "ttm_div": 5.806,
-   "yield_pct": 4.13,
+   "price": 139.26,
+   "ttm_div": 5.863,
+   "yield_pct": 4.21,
    "freq": "분기",
    "pay_months": [
     3,
@@ -315,14 +316,14 @@
    "pay_count": 4,
    "years_paid": 54,
    "cut_5y": false,
-   "div_5y_ago": 4.196,
-   "div_growth_5y_pct": 38.4,
+   "div_5y_ago": 4.248,
+   "div_growth_5y_pct": 38.0,
    "payout_pct": 73.0,
    "debt_equity_pct": 230.7,
-   "market_cap": 191729647616.0,
+   "market_cap": 189775314944.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 20.6,
+   "vol_3y_pct": 20.7,
    "mdd_5y_pct": -36.9,
    "risk": "보통",
    "checks": [
@@ -352,7 +353,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$192B",
+     "value": "$190B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -370,15 +371,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "4.1%",
+     "value": "4.2%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 145395219,
-   "need_100": 290790438,
-   "need_300": 872371315,
+   "need_50": 142514066,
+   "need_100": 285028131,
+   "need_300": 855084394,
    "status": "ok"
   },
   {
@@ -390,25 +391,26 @@
    "invests": "패스트푸드·가맹점 임대료",
    "desc": "가맹점 임대료와 로열티로 안정적으로 버는 외식 기업",
    "yahoo_name": "McDonald's Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1966-07-05",
-   "price": 271.44,
-   "ttm_div": 5.58,
-   "yield_pct": 2.06,
+   "price": 288.55,
+   "ttm_div": 7.51,
+   "yield_pct": 2.6,
    "freq": "분기",
    "pay_months": [
     3,
     6,
-    9
+    9,
+    12
    ],
-   "pay_count": 3,
+   "pay_count": 4,
    "years_paid": 50,
    "cut_5y": false,
    "div_5y_ago": 5.25,
-   "div_growth_5y_pct": 6.3,
+   "div_growth_5y_pct": 43.0,
    "payout_pct": 58.9,
    "debt_equity_pct": null,
-   "market_cap": 191578226688.0,
+   "market_cap": 203654184960.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 19.1,
@@ -441,7 +443,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$192B",
+     "value": "$204B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -459,15 +461,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.1%",
+     "value": "2.6%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 291870970,
-   "need_100": 583741941,
-   "need_300": 1751225822,
+   "need_50": 230532613,
+   "need_100": 461065227,
+   "need_300": 1383195680,
    "status": "ok"
   },
   {
@@ -479,11 +481,11 @@
    "invests": "의약품",
    "desc": "면역질환 치료제 등을 만드는 제약 기업",
    "yahoo_name": "AbbVie Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2013-01-02",
-   "price": 285.14,
+   "price": 290.78,
    "ttm_div": 6.92,
-   "yield_pct": 2.43,
+   "yield_pct": 2.38,
    "freq": "분기",
    "pay_months": [
     1,
@@ -498,7 +500,7 @@
    "div_growth_5y_pct": 33.1,
    "payout_pct": 117.3,
    "debt_equity_pct": null,
-   "market_cap": 504053465088.0,
+   "market_cap": 513987444736.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 25.1,
@@ -531,7 +533,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$504B",
+     "value": "$514B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -555,9 +557,9 @@
     }
    ],
    "pass": false,
-   "need_50": 247231227,
-   "need_100": 494462453,
-   "need_300": 1483387359,
+   "need_50": 252121386,
+   "need_100": 504242772,
+   "need_300": 1512728317,
    "status": "ok"
   },
   {
@@ -569,11 +571,11 @@
    "invests": "은행",
    "desc": "미국 최대 은행",
    "yahoo_name": "JPMorgan Chase & Co.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1980-03-17",
-   "price": 325.63,
+   "price": 305.29,
    "ttm_div": 6.15,
-   "yield_pct": 1.89,
+   "yield_pct": 2.01,
    "freq": "분기",
    "pay_months": [
     1,
@@ -588,10 +590,10 @@
    "div_growth_5y_pct": 66.2,
    "payout_pct": 25.8,
    "debt_equity_pct": null,
-   "market_cap": 864746143744.0,
+   "market_cap": 810731044864.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 23.6,
+   "vol_3y_pct": 23.7,
    "mdd_5y_pct": -39.5,
    "risk": "보통",
    "checks": [
@@ -621,7 +623,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$865B",
+     "value": "$811B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -639,15 +641,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.9%",
+     "value": "2.0%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 317687810,
-   "need_100": 635375619,
-   "need_300": 1906126858,
+   "need_50": 297843911,
+   "need_100": 595687822,
+   "need_300": 1787063465,
    "status": "ok"
   },
   {
@@ -659,11 +661,11 @@
    "invests": "통신 서비스",
    "desc": "미국 대형 통신사",
    "yahoo_name": "Verizon Communications Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1983-11-21",
-   "price": 46.58,
+   "price": 51.16,
    "ttm_div": 2.814,
-   "yield_pct": 6.04,
+   "yield_pct": 5.5,
    "freq": "분기",
    "pay_months": [
     1,
@@ -678,7 +680,7 @@
    "div_growth_5y_pct": 11.5,
    "payout_pct": 71.8,
    "debt_equity_pct": 182.0,
-   "market_cap": 193034665984.0,
+   "market_cap": 212037648384.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 23.6,
@@ -711,7 +713,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$193B",
+     "value": "$212B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -729,15 +731,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "6.0%",
+     "value": "5.5%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 99307038,
-   "need_100": 198614076,
-   "need_300": 595842227,
+   "need_50": 109083155,
+   "need_100": 218166311,
+   "need_300": 654498932,
    "status": "ok"
   },
   {
@@ -749,11 +751,11 @@
    "invests": "석유·가스",
    "desc": "미국 최대 석유 기업",
    "yahoo_name": "ExxonMobil Holdings Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 162.52,
+   "price": 163.73,
    "ttm_div": 4.16,
-   "yield_pct": 2.56,
+   "yield_pct": 2.54,
    "freq": "분기",
    "pay_months": [
     2,
@@ -768,11 +770,11 @@
    "div_growth_5y_pct": 19.2,
    "payout_pct": 42.4,
    "debt_equity_pct": 12.6,
-   "market_cap": 662959292416.0,
+   "market_cap": 667891073024.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 23.7,
-   "mdd_5y_pct": -20.7,
+   "vol_3y_pct": 23.8,
+   "mdd_5y_pct": -21.7,
    "risk": "보통",
    "checks": [
     {
@@ -801,7 +803,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$663B",
+     "value": "$668B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -813,21 +815,21 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-21%",
+     "value": "-22%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "2.6%",
+     "value": "2.5%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 234405283,
-   "need_100": 468810566,
-   "need_300": 1406431697,
+   "need_50": 236149032,
+   "need_100": 472298065,
+   "need_300": 1416894194,
    "status": "ok"
   },
   {
@@ -839,11 +841,11 @@
    "invests": "석유·가스",
    "desc": "미국 대형 석유 기업",
    "yahoo_name": "Chevron Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 213.52,
+   "price": 215.87,
    "ttm_div": 7.12,
-   "yield_pct": 3.33,
+   "yield_pct": 3.3,
    "freq": "분기",
    "pay_months": [
     2,
@@ -858,10 +860,10 @@
    "div_growth_5y_pct": 34.1,
    "payout_pct": 51.8,
    "debt_equity_pct": 16.8,
-   "market_cap": 416631685120.0,
+   "market_cap": 421217107968.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 23.1,
+   "vol_3y_pct": 23.3,
    "mdd_5y_pct": -28.9,
    "risk": "보통",
    "checks": [
@@ -891,7 +893,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$417B",
+     "value": "$421B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -915,9 +917,9 @@
     }
    ],
    "pass": true,
-   "need_50": 179932588,
-   "need_100": 359865176,
-   "need_300": 1079595527,
+   "need_50": 181912917,
+   "need_100": 363825834,
+   "need_300": 1091477503,
    "status": "ok"
   },
   {
@@ -929,11 +931,11 @@
    "invests": "상업용 부동산 임대",
    "desc": "매달 배당을 주는 대표적인 미국 리츠",
    "yahoo_name": "Realty Income Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1994-10-18",
-   "price": 58.79,
-   "ttm_div": 3.254,
-   "yield_pct": 5.53,
+   "price": 57.68,
+   "ttm_div": 3.259,
+   "yield_pct": 5.65,
    "freq": "매월",
    "pay_months": [
     1,
@@ -952,14 +954,14 @@
    "pay_count": 12,
    "years_paid": 32,
    "cut_5y": false,
-   "div_5y_ago": 2.7557,
-   "div_growth_5y_pct": 18.1,
+   "div_5y_ago": 2.775,
+   "div_growth_5y_pct": 17.4,
    "payout_pct": 222.3,
    "debt_equity_pct": 75.2,
-   "market_cap": 56071544832.0,
+   "market_cap": 55008194560.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 17.6,
+   "vol_3y_pct": 17.4,
    "mdd_5y_pct": -38.3,
    "risk": "보통",
    "checks": [
@@ -989,13 +991,13 @@
     },
     {
      "name": "시가총액",
-     "value": "$56B",
+     "value": "$55B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
     {
      "name": "변동성(3년)",
-     "value": "연 18%",
+     "value": "연 17%",
      "ok": true,
      "rule": "35% 이하"
     },
@@ -1007,15 +1009,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "5.5%",
+     "value": "5.7%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 108401968,
-   "need_100": 216803937,
-   "need_300": 650411811,
+   "need_50": 106192084,
+   "need_100": 212384168,
+   "need_300": 637152504,
    "status": "ok"
   },
   {
@@ -1027,11 +1029,11 @@
    "invests": "담배",
    "desc": "글로벌 담배 기업",
    "yahoo_name": "Philip Morris International Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2008-03-17",
-   "price": 179.57,
-   "ttm_div": 6.01,
-   "yield_pct": 3.35,
+   "price": 183.75,
+   "ttm_div": 6.14,
+   "yield_pct": 3.34,
    "freq": "분기",
    "pay_months": [
     3,
@@ -1042,11 +1044,11 @@
    "pay_count": 4,
    "years_paid": 18,
    "cut_5y": false,
-   "div_5y_ago": 4.85,
-   "div_growth_5y_pct": 23.9,
+   "div_5y_ago": 4.9,
+   "div_growth_5y_pct": 25.3,
    "payout_pct": 87.7,
    "debt_equity_pct": null,
-   "market_cap": 279887806464.0,
+   "market_cap": 286402969600.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 25.3,
@@ -1079,7 +1081,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$280B",
+     "value": "$286B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1103,9 +1105,9 @@
     }
    ],
    "pass": false,
-   "need_50": 179271222,
-   "need_100": 358542444,
-   "need_300": 1075627332,
+   "need_50": 179560261,
+   "need_100": 359120521,
+   "need_300": 1077361564,
    "status": "ok"
   },
   {
@@ -1117,11 +1119,11 @@
    "invests": "주택 개량용품 유통",
    "desc": "미국 최대 주택 개량용품 유통 기업",
    "yahoo_name": "The Home Depot, Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1981-09-22",
-   "price": 358.49,
-   "ttm_div": 9.29,
-   "yield_pct": 2.59,
+   "price": 319.86,
+   "ttm_div": 9.32,
+   "yield_pct": 2.91,
    "freq": "분기",
    "pay_months": [
     3,
@@ -1132,15 +1134,15 @@
    "pay_count": 4,
    "years_paid": 39,
    "cut_5y": false,
-   "div_5y_ago": 8.1,
-   "div_growth_5y_pct": 14.7,
+   "div_5y_ago": 6.6,
+   "div_growth_5y_pct": 41.2,
    "payout_pct": 64.5,
    "debt_equity_pct": 341.7,
-   "market_cap": 357725011968.0,
+   "market_cap": 319173001216.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 23.8,
-   "mdd_5y_pct": -35.9,
+   "mdd_5y_pct": -35.4,
    "risk": "보통",
    "checks": [
     {
@@ -1169,7 +1171,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$358B",
+     "value": "$319B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1181,21 +1183,21 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-36%",
+     "value": "-35%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "2.6%",
+     "value": "2.9%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 231536057,
-   "need_100": 463072114,
-   "need_300": 1389216343,
+   "need_50": 205918446,
+   "need_100": 411836891,
+   "need_300": 1235510673,
    "status": "ok"
   },
   {
@@ -1207,11 +1209,11 @@
    "invests": "네트워크 장비",
    "desc": "인터넷 네트워크 장비 기업",
    "yahoo_name": "Cisco Systems, Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1990-02-16",
-   "price": 101.69,
+   "price": 134.31,
    "ttm_div": 1.67,
-   "yield_pct": 1.64,
+   "yield_pct": 1.24,
    "freq": "분기",
    "pay_months": [
     1,
@@ -1226,11 +1228,11 @@
    "div_growth_5y_pct": 13.6,
    "payout_pct": 44.4,
    "debt_equity_pct": 61.0,
-   "market_cap": 400907567104.0,
+   "market_cap": 529510203392.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 28.0,
-   "mdd_5y_pct": -38.6,
+   "vol_3y_pct": 28.9,
+   "mdd_5y_pct": -37.8,
    "risk": "보통",
    "checks": [
     {
@@ -1259,33 +1261,33 @@
     },
     {
      "name": "시가총액",
-     "value": "$401B",
+     "value": "$530B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
     {
      "name": "변동성(3년)",
-     "value": "연 28%",
+     "value": "연 29%",
      "ok": true,
      "rule": "35% 이하"
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-39%",
+     "value": "-38%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "1.6%",
-     "ok": true,
+     "value": "1.2%",
+     "ok": false,
      "rule": "1.5~9.0%"
     }
    ],
-   "pass": true,
-   "need_50": 365353302,
-   "need_100": 730706604,
-   "need_300": 2192119813,
+   "pass": false,
+   "need_50": 482550889,
+   "need_100": 965101779,
+   "need_300": 2895305337,
    "status": "ok"
   },
   {
@@ -1297,11 +1299,11 @@
    "invests": "아날로그 반도체",
    "desc": "산업·자동차용 아날로그 반도체 기업",
    "yahoo_name": "Texas Instruments Incorporated",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1972-06-01",
-   "price": 295.73,
+   "price": 283.62,
    "ttm_div": 5.78,
-   "yield_pct": 1.95,
+   "yield_pct": 2.04,
    "freq": "분기",
    "pay_months": [
     1,
@@ -1316,10 +1318,10 @@
    "div_growth_5y_pct": 37.3,
    "payout_pct": 73.7,
    "debt_equity_pct": 70.7,
-   "market_cap": 270229307392.0,
+   "market_cap": 259163521024.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 39.5,
+   "vol_3y_pct": 40.1,
    "mdd_5y_pct": -33.9,
    "risk": "높음",
    "checks": [
@@ -1349,13 +1351,13 @@
     },
     {
      "name": "시가총액",
-     "value": "$270B",
+     "value": "$259B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
     {
      "name": "변동성(3년)",
-     "value": "연 39%",
+     "value": "연 40%",
      "ok": false,
      "rule": "35% 이하"
     },
@@ -1373,9 +1375,9 @@
     }
    ],
    "pass": false,
-   "need_50": 306986171,
-   "need_100": 613972341,
-   "need_300": 1841917023,
+   "need_50": 294415220,
+   "need_100": 588830440,
+   "need_300": 1766491319,
    "status": "ok"
   },
   {
@@ -1387,11 +1389,11 @@
    "invests": "반도체·소프트웨어",
    "desc": "반도체와 기업용 소프트웨어 기업",
    "yahoo_name": "Broadcom Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2009-08-06",
-   "price": 345.41,
-   "ttm_div": 2.6,
-   "yield_pct": 0.75,
+   "price": 386.85,
+   "ttm_div": 2.67,
+   "yield_pct": 0.69,
    "freq": "분기",
    "pay_months": [
     3,
@@ -1402,14 +1404,14 @@
    "pay_count": 4,
    "years_paid": 16,
    "cut_5y": false,
-   "div_5y_ago": 1.44,
-   "div_growth_5y_pct": 80.6,
-   "payout_pct": 32.4,
-   "debt_equity_pct": 59.6,
-   "market_cap": 1648811311104.0,
+   "div_5y_ago": 1.49,
+   "div_growth_5y_pct": 79.2,
+   "payout_pct": 27.9,
+   "debt_equity_pct": 51.9,
+   "market_cap": 1850681327616.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 52.0,
+   "vol_3y_pct": 52.2,
    "mdd_5y_pct": -41.5,
    "risk": "높음",
    "checks": [
@@ -1427,19 +1429,19 @@
     },
     {
      "name": "배당성향",
-     "value": "32%",
+     "value": "28%",
      "ok": true,
      "rule": "80% 이하"
     },
     {
      "name": "부채비율",
-     "value": "60%",
+     "value": "52%",
      "ok": true,
      "rule": "200% 이하"
     },
     {
      "name": "시가총액",
-     "value": "$1,649B",
+     "value": "$1,851B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1457,15 +1459,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "0.8%",
+     "value": "0.7%",
      "ok": false,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 797100008,
-   "need_100": 1594200017,
-   "need_300": 4782600051,
+   "need_50": 869325856,
+   "need_100": 1738651713,
+   "need_300": 5215955138,
    "status": "ok"
   },
   {
@@ -1477,11 +1479,11 @@
    "invests": "소프트웨어·클라우드",
    "desc": "윈도우·오피스·클라우드 기업",
    "yahoo_name": "Microsoft Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1986-03-13",
-   "price": 476.34,
+   "price": 457.31,
    "ttm_div": 3.71,
-   "yield_pct": 0.78,
+   "yield_pct": 0.81,
    "freq": "분기",
    "pay_months": [
     2,
@@ -1496,11 +1498,11 @@
    "div_growth_5y_pct": 61.3,
    "payout_pct": 19.0,
    "debt_equity_pct": 28.5,
-   "market_cap": 3537318969344.0,
+   "market_cap": 3396072898560.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 26.7,
-   "mdd_5y_pct": -37.5,
+   "vol_3y_pct": 27.2,
+   "mdd_5y_pct": -36.0,
    "risk": "보통",
    "checks": [
     {
@@ -1529,7 +1531,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$3,537B",
+     "value": "$3,396B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1541,7 +1543,7 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-37%",
+     "value": "-36%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
@@ -1553,9 +1555,9 @@
     }
    ],
    "pass": false,
-   "need_50": 770361180,
-   "need_100": 1540722360,
-   "need_300": 4622167080,
+   "need_50": 739584902,
+   "need_100": 1479169803,
+   "need_300": 4437509410,
    "status": "ok"
   },
   {
@@ -1567,28 +1569,29 @@
    "invests": "방위산업",
    "desc": "미국 최대 방위산업 기업",
    "yahoo_name": "Lockheed Martin Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 601.13,
-   "ttm_div": 10.35,
-   "yield_pct": 1.72,
+   "price": 628.87,
+   "ttm_div": 13.95,
+   "yield_pct": 2.22,
    "freq": "분기",
    "pay_months": [
     3,
     6,
-    9
+    9,
+    12
    ],
-   "pay_count": 3,
+   "pay_count": 4,
    "years_paid": 42,
    "cut_5y": false,
    "div_5y_ago": 10.6,
-   "div_growth_5y_pct": -2.4,
+   "div_growth_5y_pct": 31.6,
    "payout_pct": 49.0,
    "debt_equity_pct": 203.7,
-   "market_cap": 138864394240.0,
+   "market_cap": 145271881728.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 25.5,
+   "vol_3y_pct": 25.7,
    "mdd_5y_pct": -33.2,
    "risk": "보통",
    "checks": [
@@ -1618,7 +1621,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$139B",
+     "value": "$145B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1636,15 +1639,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.7%",
+     "value": "2.2%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 348482613,
-   "need_100": 696965226,
-   "need_300": 2090895678,
+   "need_50": 270481718,
+   "need_100": 540963437,
+   "need_300": 1622890310,
    "status": "ok"
   },
   {
@@ -1656,11 +1659,11 @@
    "invests": "의약품",
    "desc": "글로벌 제약 기업",
    "yahoo_name": "Merck & Co., Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 142.4,
-   "ttm_div": 3.4,
-   "yield_pct": 2.39,
+   "price": 137.39,
+   "ttm_div": 3.43,
+   "yield_pct": 2.5,
    "freq": "분기",
    "pay_months": [
     3,
@@ -1671,14 +1674,14 @@
    "pay_count": 4,
    "years_paid": 64,
    "cut_5y": false,
-   "div_5y_ago": 2.5405,
-   "div_growth_5y_pct": 33.8,
+   "div_5y_ago": 2.6102,
+   "div_growth_5y_pct": 31.4,
    "payout_pct": 343.4,
    "debt_equity_pct": 119.9,
-   "market_cap": 351063310336.0,
+   "market_cap": 338700107776.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 27.4,
+   "vol_3y_pct": 27.3,
    "mdd_5y_pct": -44.7,
    "risk": "보통",
    "checks": [
@@ -1708,7 +1711,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$351B",
+     "value": "$339B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1726,15 +1729,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.4%",
+     "value": "2.5%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 251302939,
-   "need_100": 502605878,
-   "need_300": 1507817634,
+   "need_50": 240332360,
+   "need_100": 480664721,
+   "need_300": 1441994163,
    "status": "ok"
   },
   {
@@ -1746,11 +1749,11 @@
    "invests": "건설·광산 장비",
    "desc": "세계 최대 건설장비 기업",
    "yahoo_name": "Caterpillar Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1962-01-02",
-   "price": 592.17,
+   "price": 567.74,
    "ttm_div": 6.28,
-   "yield_pct": 1.06,
+   "yield_pct": 1.11,
    "freq": "분기",
    "pay_months": [
     1,
@@ -1765,10 +1768,10 @@
    "div_growth_5y_pct": 46.7,
    "payout_pct": 24.2,
    "debt_equity_pct": 210.4,
-   "market_cap": 270973534208.0,
+   "market_cap": 259794518016.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 34.3,
+   "vol_3y_pct": 34.6,
    "mdd_5y_pct": -52.1,
    "risk": "높음",
    "checks": [
@@ -1798,13 +1801,13 @@
     },
     {
      "name": "시가총액",
-     "value": "$271B",
+     "value": "$260B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
     {
      "name": "변동성(3년)",
-     "value": "연 34%",
+     "value": "연 35%",
      "ok": true,
      "rule": "35% 이하"
     },
@@ -1822,9 +1825,9 @@
     }
    ],
    "pass": false,
-   "need_50": 565767500,
-   "need_100": 1131534999,
-   "need_300": 3394604998,
+   "need_50": 542426742,
+   "need_100": 1084853485,
+   "need_300": 3254560454,
    "status": "ok"
   },
   {
@@ -1836,11 +1839,11 @@
    "invests": "급여·인사 서비스",
    "desc": "기업 급여 처리 서비스 기업",
    "yahoo_name": "Automatic Data Processing, Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1980-03-17",
-   "price": 312.33,
-   "ttm_div": 6.8,
-   "yield_pct": 2.18,
+   "price": 317.76,
+   "ttm_div": 7.0,
+   "yield_pct": 2.2,
    "freq": "분기",
    "pay_months": [
     3,
@@ -1851,11 +1854,11 @@
    "pay_count": 4,
    "years_paid": 43,
    "cut_5y": false,
-   "div_5y_ago": 3.72,
+   "div_5y_ago": 3.83,
    "div_growth_5y_pct": 82.8,
    "payout_pct": 60.3,
    "debt_equity_pct": 109.8,
-   "market_cap": 123295203328.0,
+   "market_cap": 125438754816.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 21.8,
@@ -1888,7 +1891,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$123B",
+     "value": "$125B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1912,9 +1915,9 @@
     }
    ],
    "pass": true,
-   "need_50": 275585282,
-   "need_100": 551170565,
-   "need_300": 1653511694,
+   "need_50": 272365723,
+   "need_100": 544731445,
+   "need_300": 1634194336,
    "status": "ok"
   },
   {
@@ -1926,11 +1929,11 @@
    "invests": "전력",
    "desc": "미국 최대 전력·신재생 에너지 기업",
    "yahoo_name": "NextEra Energy, Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1973-02-21",
-   "price": 85.04,
+   "price": 82.25,
    "ttm_div": 2.492,
-   "yield_pct": 2.93,
+   "yield_pct": 3.03,
    "freq": "분기",
    "pay_months": [
     2,
@@ -1945,11 +1948,11 @@
    "div_growth_5y_pct": 61.8,
    "payout_pct": 43.9,
    "debt_equity_pct": 153.3,
-   "market_cap": 178354913280.0,
+   "market_cap": 172503433216.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 25.2,
-   "mdd_5y_pct": -47.2,
+   "vol_3y_pct": 25.1,
+   "mdd_5y_pct": -46.2,
    "risk": "보통",
    "checks": [
     {
@@ -1978,7 +1981,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$178B",
+     "value": "$173B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -1990,21 +1993,21 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-47%",
+     "value": "-46%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "2.9%",
+     "value": "3.0%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 204751206,
-   "need_100": 409502412,
-   "need_300": 1228507236,
+   "need_50": 198033708,
+   "need_100": 396067416,
+   "need_300": 1188202247,
    "status": "ok"
   },
   {
@@ -2016,11 +2019,11 @@
    "invests": "전력",
    "desc": "미국 대형 전력 회사",
    "yahoo_name": "Duke Energy Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1980-03-17",
-   "price": 129.95,
+   "price": 127.08,
    "ttm_div": 4.3,
-   "yield_pct": 3.31,
+   "yield_pct": 3.38,
    "freq": "분기",
    "pay_months": [
     2,
@@ -2035,10 +2038,10 @@
    "div_growth_5y_pct": 10.3,
    "payout_pct": 62.8,
    "debt_equity_pct": 163.0,
-   "market_cap": 101324890112.0,
+   "market_cap": 99085328384.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 16.7,
+   "vol_3y_pct": 16.6,
    "mdd_5y_pct": -26.0,
    "risk": "낮음",
    "checks": [
@@ -2068,7 +2071,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$101B",
+     "value": "$99B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2086,15 +2089,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "3.3%",
+     "value": "3.4%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 181328792,
-   "need_100": 362657584,
-   "need_300": 1087972753,
+   "need_50": 177320933,
+   "need_100": 354641866,
+   "need_300": 1063925597,
    "status": "ok"
   },
   {
@@ -2106,11 +2109,11 @@
    "invests": "전력",
    "desc": "미국 남동부 전력 회사",
    "yahoo_name": "The Southern Company",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1981-12-31",
-   "price": 93.79,
+   "price": 92.63,
    "ttm_div": 3.02,
-   "yield_pct": 3.22,
+   "yield_pct": 3.26,
    "freq": "분기",
    "pay_months": [
     2,
@@ -2125,10 +2128,10 @@
    "div_growth_5y_pct": 15.3,
    "payout_pct": 68.5,
    "debt_equity_pct": 168.5,
-   "market_cap": 109190217728.0,
+   "market_cap": 107845492736.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 17.5,
+   "vol_3y_pct": 17.3,
    "mdd_5y_pct": -23.3,
    "risk": "낮음",
    "checks": [
@@ -2158,13 +2161,13 @@
     },
     {
      "name": "시가총액",
-     "value": "$109B",
+     "value": "$108B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
     {
      "name": "변동성(3년)",
-     "value": "연 18%",
+     "value": "연 17%",
      "ok": true,
      "rule": "35% 이하"
     },
@@ -2176,15 +2179,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "3.2%",
+     "value": "3.3%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 186327822,
-   "need_100": 372655644,
-   "need_300": 1117966931,
+   "need_50": 184033107,
+   "need_100": 368066214,
+   "need_300": 1104198643,
    "status": "ok"
   },
   {
@@ -2196,11 +2199,11 @@
    "invests": "유통",
    "desc": "미국 최대 유통 기업",
    "yahoo_name": "Walmart Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1972-08-25",
-   "price": 127.03,
-   "ttm_div": 0.979,
-   "yield_pct": 0.77,
+   "price": 123.21,
+   "ttm_div": 0.992,
+   "yield_pct": 0.81,
    "freq": "분기",
    "pay_months": [
     3,
@@ -2211,14 +2214,14 @@
    "pay_count": 4,
    "years_paid": 52,
    "cut_5y": false,
-   "div_5y_ago": 0.73,
-   "div_growth_5y_pct": 34.1,
+   "div_5y_ago": 0.7333,
+   "div_growth_5y_pct": 35.3,
    "payout_pct": 37.3,
-   "debt_equity_pct": 76.0,
-   "market_cap": 1010914754560.0,
+   "debt_equity_pct": 77.3,
+   "market_cap": 975634694144.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 23.3,
+   "vol_3y_pct": 23.2,
    "mdd_5y_pct": -26.0,
    "risk": "보통",
    "checks": [
@@ -2242,13 +2245,13 @@
     },
     {
      "name": "부채비율",
-     "value": "76%",
+     "value": "77%",
      "ok": true,
      "rule": "200% 이하"
     },
     {
      "name": "시가총액",
-     "value": "$1,011B",
+     "value": "$976B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2272,9 +2275,9 @@
     }
    ],
    "pass": false,
-   "need_50": 778529104,
-   "need_100": 1557058208,
-   "need_300": 4671174623,
+   "need_50": 745221769,
+   "need_100": 1490443537,
+   "need_300": 4471330612,
    "status": "ok"
   },
   {
@@ -2286,11 +2289,11 @@
    "invests": "생활용품(치약·세제)",
    "desc": "치약과 생활용품 기업",
    "yahoo_name": "Colgate-Palmolive Company",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1973-05-02",
-   "price": 96.84,
+   "price": 94.06,
    "ttm_div": 2.11,
-   "yield_pct": 2.18,
+   "yield_pct": 2.24,
    "freq": "분기",
    "pay_months": [
     1,
@@ -2305,10 +2308,10 @@
    "div_growth_5y_pct": 17.9,
    "payout_pct": 81.7,
    "debt_equity_pct": 1205.6,
-   "market_cap": 76980183040.0,
+   "market_cap": 74770219008.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 20.3,
+   "vol_3y_pct": 20.1,
    "mdd_5y_pct": -31.1,
    "risk": "보통",
    "checks": [
@@ -2338,7 +2341,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$77B",
+     "value": "$75B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2362,9 +2365,9 @@
     }
    ],
    "pass": false,
-   "need_50": 275374701,
-   "need_100": 550749402,
-   "need_300": 1652248205,
+   "need_50": 267469187,
+   "need_100": 534938375,
+   "need_300": 1604815124,
    "status": "ok"
   },
   {
@@ -2376,11 +2379,11 @@
    "invests": "생활용품(화장지·기저귀)",
    "desc": "화장지와 기저귀 등 생활용품 기업",
    "yahoo_name": "Kimberly-Clark Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1980-03-17",
-   "price": 106.99,
-   "ttm_div": 5.1,
-   "yield_pct": 4.77,
+   "price": 99.18,
+   "ttm_div": 5.12,
+   "yield_pct": 5.16,
    "freq": "분기",
    "pay_months": [
     3,
@@ -2391,11 +2394,11 @@
    "pay_count": 4,
    "years_paid": 41,
    "cut_5y": false,
-   "div_5y_ago": 4.49,
-   "div_growth_5y_pct": 13.6,
+   "div_5y_ago": 4.56,
+   "div_growth_5y_pct": 12.3,
    "payout_pct": 97.3,
    "debt_equity_pct": 211.9,
-   "market_cap": 65657122816.0,
+   "market_cap": 60864319488.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 23.0,
@@ -2428,7 +2431,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$66B",
+     "value": "$61B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2446,15 +2449,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "4.8%",
+     "value": "5.2%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 125870586,
-   "need_100": 251741171,
-   "need_300": 755223514,
+   "need_50": 116226563,
+   "need_100": 232453126,
+   "need_300": 697359377,
    "status": "ok"
   },
   {
@@ -2466,11 +2469,11 @@
    "invests": "철도 운송",
    "desc": "미국 서부 대형 철도 회사",
    "yahoo_name": "Union Pacific Corporation",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1980-01-02",
-   "price": 303.4,
-   "ttm_div": 5.56,
-   "yield_pct": 1.83,
+   "price": 288.77,
+   "ttm_div": 5.6,
+   "yield_pct": 1.94,
    "freq": "분기",
    "pay_months": [
     2,
@@ -2481,11 +2484,11 @@
    "pay_count": 4,
    "years_paid": 46,
    "cut_5y": false,
-   "div_5y_ago": 3.11,
-   "div_growth_5y_pct": 78.8,
+   "div_5y_ago": 4.29,
+   "div_growth_5y_pct": 30.5,
    "payout_pct": 43.4,
    "debt_equity_pct": 141.3,
-   "market_cap": 180295581696.0,
+   "market_cap": 171601690624.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 21.7,
@@ -2518,7 +2521,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$180B",
+     "value": "$172B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2536,15 +2539,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.8%",
+     "value": "1.9%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 327410065,
-   "need_100": 654820131,
-   "need_300": 1964460392,
+   "need_50": 309396417,
+   "need_100": 618792834,
+   "need_300": 1856378501,
    "status": "ok"
   },
   {
@@ -2556,11 +2559,11 @@
    "invests": "바이오 의약품",
    "desc": "대형 바이오 제약 기업",
    "yahoo_name": "Amgen Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1983-06-17",
-   "price": 467.97,
+   "price": 470.33,
    "ttm_div": 10.08,
-   "yield_pct": 2.15,
+   "yield_pct": 2.14,
    "freq": "분기",
    "pay_months": [
     2,
@@ -2575,10 +2578,10 @@
    "div_growth_5y_pct": 43.2,
    "payout_pct": 57.6,
    "debt_equity_pct": 376.3,
-   "market_cap": 253130342400.0,
+   "market_cap": 254406885376.0,
    "aum": null,
    "fee_pct": null,
-   "vol_3y_pct": 27.6,
+   "vol_3y_pct": 27.5,
    "mdd_5y_pct": -26.7,
    "risk": "보통",
    "checks": [
@@ -2608,7 +2611,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$253B",
+     "value": "$254B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2626,15 +2629,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.2%",
+     "value": "2.1%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": false,
-   "need_50": 278553572,
-   "need_100": 557107144,
-   "need_300": 1671321433,
+   "need_50": 279958325,
+   "need_100": 559916651,
+   "need_300": 1679749952,
    "status": "ok"
   },
   {
@@ -2646,11 +2649,11 @@
    "invests": "자산운용",
    "desc": "세계 최대 자산운용사",
    "yahoo_name": "BlackRock, Inc.",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1999-10-01",
-   "price": 1171.12,
-   "ttm_div": 22.4,
-   "yield_pct": 1.91,
+   "price": 1104.59,
+   "ttm_div": 22.92,
+   "yield_pct": 2.07,
    "freq": "분기",
    "pay_months": [
     3,
@@ -2661,15 +2664,15 @@
    "pay_count": 4,
    "years_paid": 23,
    "cut_5y": false,
-   "div_5y_ago": 16.02,
-   "div_growth_5y_pct": 39.8,
+   "div_5y_ago": 16.52,
+   "div_growth_5y_pct": 38.7,
    "payout_pct": 51.0,
    "debt_equity_pct": 22.1,
-   "market_cap": 180848361472.0,
+   "market_cap": 170574561280.0,
    "aum": null,
    "fee_pct": null,
    "vol_3y_pct": 25.3,
-   "mdd_5y_pct": -42.6,
+   "mdd_5y_pct": -42.1,
    "risk": "보통",
    "checks": [
     {
@@ -2698,7 +2701,7 @@
     },
     {
      "name": "시가총액",
-     "value": "$181B",
+     "value": "$171B",
      "ok": true,
      "rule": "미국 300억달러·국내 3조원 이상"
     },
@@ -2710,21 +2713,21 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-43%",
+     "value": "-42%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "1.9%",
+     "value": "2.1%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 313692856,
-   "need_100": 627385712,
-   "need_300": 1882157135,
+   "need_50": 289159677,
+   "need_100": 578319354,
+   "need_300": 1734958061,
    "status": "ok"
   },
   {
@@ -2736,11 +2739,11 @@
    "invests": "미국 배당성장 우량주 약 100개",
    "desc": "10년 이상 배당을 이어온 재무 우량 기업에 나눠 투자하는 ETF",
    "yahoo_name": "Schwab U.S. Dividend Equity ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2011-10-20",
-   "price": 35.38,
-   "ttm_div": 1.055,
-   "yield_pct": 2.98,
+   "price": 34.52,
+   "ttm_div": 1.057,
+   "yield_pct": 3.06,
    "freq": "분기",
    "pay_months": [
     3,
@@ -2751,14 +2754,14 @@
    "pay_count": 4,
    "years_paid": 15,
    "cut_5y": false,
-   "div_5y_ago": 0.744,
-   "div_growth_5y_pct": 41.8,
+   "div_5y_ago": 0.75,
+   "div_growth_5y_pct": 40.9,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 121091694592.0,
+   "aum": 123371577344.0,
    "fee_pct": 0.06,
-   "vol_3y_pct": 13.5,
+   "vol_3y_pct": 13.6,
    "mdd_5y_pct": -18.9,
    "risk": "낮음",
    "checks": [
@@ -2776,7 +2779,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$121.1B",
+     "value": "$123.4B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -2788,7 +2791,7 @@
     },
     {
      "name": "변동성(3년)",
-     "value": "연 13%",
+     "value": "연 14%",
      "ok": true,
      "rule": "35% 이하"
     },
@@ -2800,15 +2803,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "3.0%",
+     "value": "3.1%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 201194510,
-   "need_100": 402389020,
-   "need_300": 1207167060,
+   "need_50": 195950807,
+   "need_100": 391901614,
+   "need_300": 1175704841,
    "status": "ok"
   },
   {
@@ -2820,27 +2823,26 @@
    "invests": "미국 고배당주 약 500개",
    "desc": "배당수익률이 평균보다 높은 미국 대형주에 넓게 투자하는 ETF",
    "yahoo_name": "Vanguard High Dividend Yield Index Fund ETF Shares",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2006-11-16",
-   "price": 161.49,
-   "ttm_div": 3.676,
-   "yield_pct": 2.28,
+   "price": 158.82,
+   "ttm_div": 2.729,
+   "yield_pct": 1.72,
    "freq": "분기",
    "pay_months": [
     3,
     6,
-    9,
-    12
+    9
    ],
-   "pay_count": 4,
+   "pay_count": 3,
    "years_paid": 20,
-   "cut_5y": false,
-   "div_5y_ago": 2.967,
-   "div_growth_5y_pct": 23.9,
+   "cut_5y": true,
+   "div_5y_ago": 3.096,
+   "div_growth_5y_pct": -11.9,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 100987871232.0,
+   "aum": 99172016128.0,
    "fee_pct": 0.04,
    "vol_3y_pct": 12.8,
    "mdd_5y_pct": -17.5,
@@ -2854,13 +2856,13 @@
     },
     {
      "name": "분배 삭감",
-     "value": "없음",
-     "ok": true,
+     "value": "있음",
+     "ok": false,
      "rule": "최근 6년간 없어야 통과"
     },
     {
      "name": "운용 규모",
-     "value": "$101.0B",
+     "value": "$99.2B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -2884,15 +2886,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.3%",
+     "value": "1.7%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
-   "pass": true,
-   "need_50": 263581667,
-   "need_100": 527163334,
-   "need_300": 1581490003,
+   "pass": false,
+   "need_50": 349182867,
+   "need_100": 698365734,
+   "need_300": 2095097202,
    "status": "ok"
   },
   {
@@ -2904,11 +2906,11 @@
    "invests": "미국 배당성장주",
    "desc": "10년 이상 배당을 늘려온 미국 기업에 투자하는 ETF",
    "yahoo_name": "Vanguard Dividend Appreciation Index Fund ETF Shares",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2006-05-02",
-   "price": 245.83,
-   "ttm_div": 3.646,
-   "yield_pct": 1.48,
+   "price": 240.95,
+   "ttm_div": 3.831,
+   "yield_pct": 1.59,
    "freq": "분기",
    "pay_months": [
     3,
@@ -2919,14 +2921,14 @@
    "pay_count": 4,
    "years_paid": 20,
    "cut_5y": false,
-   "div_5y_ago": 2.552,
-   "div_growth_5y_pct": 42.9,
+   "div_5y_ago": 2.661,
+   "div_growth_5y_pct": 44.0,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 135700684800.0,
+   "aum": 134959456256.0,
    "fee_pct": 0.04,
-   "vol_3y_pct": 12.6,
+   "vol_3y_pct": 12.8,
    "mdd_5y_pct": -21.5,
    "risk": "낮음",
    "checks": [
@@ -2944,7 +2946,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$135.7B",
+     "value": "$135.0B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -2968,15 +2970,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.5%",
-     "ok": false,
+     "value": "1.6%",
+     "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
-   "pass": false,
-   "need_50": 404547452,
-   "need_100": 809094905,
-   "need_300": 2427284714,
+   "pass": true,
+   "need_50": 377368828,
+   "need_100": 754737657,
+   "need_300": 2264212971,
    "status": "ok"
   },
   {
@@ -2988,11 +2990,11 @@
    "invests": "미국 배당성장주",
    "desc": "배당을 꾸준히 늘리면서 배당 여력도 있는 기업에 투자하는 ETF",
    "yahoo_name": "iShares Core Dividend Growth ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2014-06-12",
-   "price": 80.0,
-   "ttm_div": 1.494,
-   "yield_pct": 1.87,
+   "price": 78.27,
+   "ttm_div": 1.576,
+   "yield_pct": 2.01,
    "freq": "분기",
    "pay_months": [
     3,
@@ -3003,14 +3005,14 @@
    "pay_count": 4,
    "years_paid": 12,
    "cut_5y": false,
-   "div_5y_ago": 1.046,
-   "div_growth_5y_pct": 42.8,
+   "div_5y_ago": 1.072,
+   "div_growth_5y_pct": 47.0,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 45256122368.0,
+   "aum": 44915163136.0,
    "fee_pct": 0.08,
-   "vol_3y_pct": 12.1,
+   "vol_3y_pct": 12.2,
    "mdd_5y_pct": -20.7,
    "risk": "낮음",
    "checks": [
@@ -3028,7 +3030,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$45.3B",
+     "value": "$44.9B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3052,15 +3054,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.9%",
+     "value": "2.0%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 321305210,
-   "need_100": 642610420,
-   "need_300": 1927831259,
+   "need_50": 297982221,
+   "need_100": 595964441,
+   "need_300": 1787893324,
    "status": "ok"
   },
   {
@@ -3072,12 +3074,12 @@
    "invests": "미국 고배당 우량주 약 75개",
    "desc": "재무 건전성을 걸러낸 고배당 기업에 투자하는 ETF",
    "yahoo_name": "iShares Core High Dividend ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2011-03-31",
-   "price": 30.33,
-   "ttm_div": 1.0232,
-   "yield_pct": 3.37,
-   "freq": "분기",
+   "price": 30.16,
+   "ttm_div": 0.9116,
+   "yield_pct": 3.02,
+   "freq": "매월",
    "pay_months": [
     3,
     6,
@@ -3091,12 +3093,12 @@
    "pay_count": 8,
    "years_paid": 15,
    "cut_5y": false,
-   "div_5y_ago": 0.6758,
-   "div_growth_5y_pct": 51.4,
+   "div_5y_ago": 0.7014,
+   "div_growth_5y_pct": 30.0,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 16281927680.0,
+   "aum": 16563660800.0,
    "fee_pct": 0.08,
    "vol_3y_pct": 12.0,
    "mdd_5y_pct": -16.9,
@@ -3116,7 +3118,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$16.3B",
+     "value": "$16.6B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3140,15 +3142,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "3.4%",
+     "value": "3.0%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 177854373,
-   "need_100": 355708746,
-   "need_300": 1067126239,
+   "need_50": 198508117,
+   "need_100": 397016233,
+   "need_300": 1191048700,
    "status": "ok"
   },
   {
@@ -3160,11 +3162,11 @@
    "invests": "25년 이상 배당 증가 S&P 500 기업",
    "desc": "25년 넘게 배당을 늘려온 '배당 귀족' 기업에 같은 비중으로 투자하는 ETF",
    "yahoo_name": "ProShares S&P 500 Dividend Aristocrats ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2013-10-10",
-   "price": 60.35,
-   "ttm_div": 1.1735,
-   "yield_pct": 1.94,
+   "price": 57.86,
+   "ttm_div": 1.273,
+   "yield_pct": 2.2,
    "freq": "분기",
    "pay_months": [
     3,
@@ -3175,12 +3177,12 @@
    "pay_count": 4,
    "years_paid": 13,
    "cut_5y": false,
-   "div_5y_ago": 0.8805,
-   "div_growth_5y_pct": 33.3,
+   "div_5y_ago": 0.93,
+   "div_growth_5y_pct": 36.9,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 11900102656.0,
+   "aum": 12237611008.0,
    "fee_pct": 0.35,
    "vol_3y_pct": 13.2,
    "mdd_5y_pct": -19.0,
@@ -3200,7 +3202,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$11.9B",
+     "value": "$12.2B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3224,15 +3226,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "1.9%",
+     "value": "2.2%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 308589687,
-   "need_100": 617179373,
-   "need_300": 1851538120,
+   "need_50": 272710136,
+   "need_100": 545420273,
+   "need_300": 1636260819,
    "status": "ok"
   },
   {
@@ -3244,11 +3246,11 @@
    "invests": "S&P 500 중 고배당 80개",
    "desc": "S&P 500 안에서 배당수익률이 높은 80개 기업에 투자하는 ETF",
    "yahoo_name": "State Street SPDR Portfolio S&P 500 High Dividend ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2015-10-22",
-   "price": 49.18,
-   "ttm_div": 2.06,
-   "yield_pct": 4.19,
+   "price": 46.89,
+   "ttm_div": 2.166,
+   "yield_pct": 4.62,
    "freq": "분기",
    "pay_months": [
     3,
@@ -3259,14 +3261,14 @@
    "pay_count": 4,
    "years_paid": 11,
    "cut_5y": false,
-   "div_5y_ago": 1.63,
-   "div_growth_5y_pct": 26.4,
+   "div_5y_ago": 1.151,
+   "div_growth_5y_pct": 88.2,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 7642839552.0,
+   "aum": 7715586048.0,
    "fee_pct": 0.07,
-   "vol_3y_pct": 14.2,
+   "vol_3y_pct": 14.0,
    "mdd_5y_pct": -27.4,
    "risk": "낮음",
    "checks": [
@@ -3284,7 +3286,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$7.6B",
+     "value": "$7.7B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3308,15 +3310,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "4.2%",
+     "value": "4.6%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 143228742,
-   "need_100": 286457484,
-   "need_300": 859372452,
+   "need_50": 129889195,
+   "need_100": 259778390,
+   "need_300": 779335170,
    "status": "ok"
   },
   {
@@ -3328,11 +3330,11 @@
    "invests": "미국 배당주 약 100개",
    "desc": "배당을 꾸준히 지급해 온 미국 기업에 투자하는 ETF",
    "yahoo_name": "iShares Select Dividend ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2003-11-07",
-   "price": 160.23,
-   "ttm_div": 5.341,
-   "yield_pct": 3.33,
+   "price": 151.42,
+   "ttm_div": 5.717,
+   "yield_pct": 3.78,
    "freq": "분기",
    "pay_months": [
     3,
@@ -3343,14 +3345,14 @@
    "pay_count": 4,
    "years_paid": 23,
    "cut_5y": false,
-   "div_5y_ago": 3.816,
-   "div_growth_5y_pct": 40.0,
+   "div_5y_ago": 3.823,
+   "div_growth_5y_pct": 49.5,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 23690563584.0,
+   "aum": 23381526528.0,
    "fee_pct": 0.38,
-   "vol_3y_pct": 13.9,
+   "vol_3y_pct": 14.0,
    "mdd_5y_pct": -22.1,
    "risk": "낮음",
    "checks": [
@@ -3368,7 +3370,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$23.7B",
+     "value": "$23.4B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3392,15 +3394,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "3.3%",
+     "value": "3.8%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 179994390,
-   "need_100": 359988780,
-   "need_300": 1079966340,
+   "need_50": 158915513,
+   "need_100": 317831026,
+   "need_300": 953493079,
    "status": "ok"
   },
   {
@@ -3412,11 +3414,11 @@
    "invests": "미국 대형주+옵션 프리미엄",
    "desc": "미국 주식에 투자하면서 옵션을 팔아 매달 분배금을 주는 ETF",
    "yahoo_name": "JPMorgan Equity Premium Income ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2020-05-21",
-   "price": 56.78,
-   "ttm_div": 4.193,
-   "yield_pct": 7.39,
+   "price": 55.87,
+   "ttm_div": 4.643,
+   "yield_pct": 8.31,
    "freq": "매월",
    "pay_months": [
     2,
@@ -3431,18 +3433,18 @@
     11,
     12
    ],
-   "pay_count": 11,
+   "pay_count": 12,
    "years_paid": 6,
    "cut_5y": true,
-   "div_5y_ago": 4.246,
-   "div_growth_5y_pct": -1.2,
+   "div_5y_ago": 4.162,
+   "div_growth_5y_pct": 11.6,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 46156169216.0,
+   "aum": 46160273408.0,
    "fee_pct": 0.35,
-   "vol_3y_pct": 10.9,
-   "mdd_5y_pct": -20.0,
+   "vol_3y_pct": 11.1,
+   "mdd_5y_pct": -19.3,
    "risk": "낮음",
    "checks": [
     {
@@ -3477,21 +3479,21 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-20%",
+     "value": "-19%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "7.4%",
+     "value": "8.3%",
      "ok": true,
      "rule": "1.5~12.0%"
     }
    ],
    "pass": true,
-   "need_50": 81243057,
-   "need_100": 162486114,
-   "need_300": 487458342,
+   "need_50": 72199008,
+   "need_100": 144398016,
+   "need_300": 433194047,
    "status": "ok"
   },
   {
@@ -3503,11 +3505,11 @@
    "invests": "나스닥100 주식+옵션 프리미엄",
    "desc": "나스닥 기업에 투자하면서 옵션을 팔아 매달 분배금을 주는 ETF",
    "yahoo_name": "JPMorgan Nasdaq Equity Premium Income ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2022-05-04",
-   "price": 54.63,
-   "ttm_div": 6.397,
-   "yield_pct": 11.71,
+   "price": 54.04,
+   "ttm_div": 7.188,
+   "yield_pct": 13.3,
    "freq": "매월",
    "pay_months": [
     2,
@@ -3522,7 +3524,7 @@
     11,
     12
    ],
-   "pay_count": 11,
+   "pay_count": 12,
    "years_paid": 4,
    "cut_5y": false,
    "div_5y_ago": null,
@@ -3530,9 +3532,9 @@
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 42491858944.0,
+   "aum": 41304584192.0,
    "fee_pct": 0.35,
-   "vol_3y_pct": 17.5,
+   "vol_3y_pct": 17.9,
    "mdd_5y_pct": -21.6,
    "risk": "낮음",
    "checks": [
@@ -3550,7 +3552,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$42.5B",
+     "value": "$41.3B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3574,15 +3576,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "11.7%",
-     "ok": true,
+     "value": "13.3%",
+     "ok": false,
      "rule": "1.5~12.0%"
     }
    ],
-   "pass": true,
-   "need_50": 51239645,
-   "need_100": 102479289,
-   "need_300": 307437868,
+   "pass": false,
+   "need_50": 45108515,
+   "need_100": 90217030,
+   "need_300": 270651090,
    "status": "ok"
   },
   {
@@ -3594,11 +3596,11 @@
    "invests": "미국 배당주+일부 콜옵션 매도",
    "desc": "배당주에 투자하고 일부 옵션을 팔아 매달 분배금을 주는 ETF",
    "yahoo_name": "Amplify CWP Enhanced Dividend Income ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2016-12-15",
-   "price": 45.9,
-   "ttm_div": 2.993,
-   "yield_pct": 6.52,
+   "price": 44.63,
+   "ttm_div": 2.222,
+   "yield_pct": 4.98,
    "freq": "매월",
    "pay_months": [
     1,
@@ -3617,14 +3619,14 @@
    "pay_count": 12,
    "years_paid": 9,
    "cut_5y": false,
-   "div_5y_ago": 1.824,
-   "div_growth_5y_pct": 64.1,
+   "div_5y_ago": 1.828,
+   "div_growth_5y_pct": 21.6,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 8008647168.0,
+   "aum": 7787033088.0,
    "fee_pct": 0.56,
-   "vol_3y_pct": 11.3,
+   "vol_3y_pct": 11.5,
    "mdd_5y_pct": -16.6,
    "risk": "낮음",
    "checks": [
@@ -3642,7 +3644,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$8.0B",
+     "value": "$7.8B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3654,7 +3656,7 @@
     },
     {
      "name": "변동성(3년)",
-     "value": "연 11%",
+     "value": "연 12%",
      "ok": true,
      "rule": "35% 이하"
     },
@@ -3666,15 +3668,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "6.5%",
+     "value": "5.0%",
      "ok": true,
      "rule": "1.5~12.0%"
     }
    ],
    "pass": true,
-   "need_50": 92014704,
-   "need_100": 184029408,
-   "need_300": 552088224,
+   "need_50": 120513054,
+   "need_100": 241026108,
+   "need_300": 723078325,
    "status": "ok"
   },
   {
@@ -3686,11 +3688,11 @@
    "invests": "나스닥100+커버드콜",
    "desc": "나스닥100을 보유하며 콜옵션을 팔아 매달 분배금을 주는 ETF",
    "yahoo_name": "Global X NASDAQ 100 Covered Call ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2013-12-12",
-   "price": 16.69,
-   "ttm_div": 2.129,
-   "yield_pct": 12.75,
+   "price": 16.45,
+   "ttm_div": 2.582,
+   "yield_pct": 15.7,
    "freq": "매월",
    "pay_months": [
     1,
@@ -3706,18 +3708,18 @@
     11,
     12
    ],
-   "pay_count": 12,
+   "pay_count": 13,
    "years_paid": 12,
    "cut_5y": true,
-   "div_5y_ago": 2.582,
-   "div_growth_5y_pct": -17.5,
+   "div_5y_ago": 2.851,
+   "div_growth_5y_pct": -9.4,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 8199295488.0,
+   "aum": 7490430464.0,
    "fee_pct": 0.6,
-   "vol_3y_pct": 15.1,
-   "mdd_5y_pct": -34.5,
+   "vol_3y_pct": 15.3,
+   "mdd_5y_pct": -32.8,
    "risk": "보통",
    "checks": [
     {
@@ -3734,7 +3736,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$8.2B",
+     "value": "$7.5B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3752,21 +3754,21 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-34%",
+     "value": "-33%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
     {
      "name": "배당수익률",
-     "value": "12.8%",
+     "value": "15.7%",
      "ok": false,
      "rule": "1.5~12.0%"
     }
    ],
    "pass": false,
-   "need_50": 47050257,
-   "need_100": 94100515,
-   "need_300": 282301545,
+   "need_50": 38226183,
+   "need_100": 76452366,
+   "need_300": 229357098,
    "status": "ok"
   },
   {
@@ -3778,11 +3780,11 @@
    "invests": "S&P 500+커버드콜",
    "desc": "S&P 500을 보유하며 콜옵션을 팔아 매달 분배금을 주는 ETF",
    "yahoo_name": "Global X S&P 500 Covered Call ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2013-06-24",
-   "price": 39.1,
-   "ttm_div": 4.216,
-   "yield_pct": 10.78,
+   "price": 38.5,
+   "ttm_div": 4.282,
+   "yield_pct": 11.12,
    "freq": "매월",
    "pay_months": [
     1,
@@ -3800,17 +3802,17 @@
    ],
    "pay_count": 12,
    "years_paid": 13,
-   "cut_5y": true,
-   "div_5y_ago": 4.531,
-   "div_growth_5y_pct": -7.0,
+   "cut_5y": false,
+   "div_5y_ago": 4.585,
+   "div_growth_5y_pct": -6.6,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 3350652416.0,
+   "aum": 3194870016.0,
    "fee_pct": 0.6,
-   "vol_3y_pct": 11.3,
-   "mdd_5y_pct": -30.3,
-   "risk": "보통",
+   "vol_3y_pct": 11.5,
+   "mdd_5y_pct": -29.9,
+   "risk": "낮음",
    "checks": [
     {
      "name": "연속 분배",
@@ -3820,13 +3822,13 @@
     },
     {
      "name": "분배 삭감",
-     "value": "있음",
+     "value": "없음",
      "ok": null,
      "rule": "최근 6년간 없어야 통과"
     },
     {
      "name": "운용 규모",
-     "value": "$3.4B",
+     "value": "$3.2B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3850,15 +3852,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "10.8%",
+     "value": "11.1%",
      "ok": true,
      "rule": "1.5~12.0%"
     }
    ],
    "pass": true,
-   "need_50": 55645159,
-   "need_100": 111290318,
-   "need_300": 333870955,
+   "need_50": 53946754,
+   "need_100": 107893508,
+   "need_300": 323680523,
    "status": "ok"
   },
   {
@@ -3870,11 +3872,11 @@
    "invests": "미국 리츠(부동산투자회사)",
    "desc": "오피스·물류·주거 등 미국 부동산 임대 수익을 나눠 받는 ETF",
    "yahoo_name": "Vanguard Real Estate Index Fund ETF Shares",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "2004-09-29",
-   "price": 94.71,
-   "ttm_div": 3.407,
-   "yield_pct": 3.6,
+   "price": 94.81,
+   "ttm_div": 3.401,
+   "yield_pct": 3.59,
    "freq": "분기",
    "pay_months": [
     3,
@@ -3885,15 +3887,15 @@
    "pay_count": 4,
    "years_paid": 22,
    "cut_5y": false,
-   "div_5y_ago": 3.25,
-   "div_growth_5y_pct": 4.8,
+   "div_5y_ago": 2.965,
+   "div_growth_5y_pct": 14.7,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 69458698240.0,
+   "aum": 70354272256.0,
    "fee_pct": 0.13,
-   "vol_3y_pct": 16.3,
-   "mdd_5y_pct": -38.8,
+   "vol_3y_pct": 16.1,
+   "mdd_5y_pct": -38.3,
    "risk": "보통",
    "checks": [
     {
@@ -3910,7 +3912,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$69.5B",
+     "value": "$70.4B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -3928,7 +3930,7 @@
     },
     {
      "name": "최대 낙폭(5년)",
-     "value": "-39%",
+     "value": "-38%",
      "ok": true,
      "rule": "-50%보다 작게"
     },
@@ -3940,9 +3942,9 @@
     }
    ],
    "pass": true,
-   "need_50": 166783097,
-   "need_100": 333566194,
-   "need_300": 1000698581,
+   "need_50": 167262566,
+   "need_100": 334525131,
+   "need_300": 1003575393,
    "status": "ok"
   },
   {
@@ -3954,11 +3956,11 @@
    "invests": "미국 전력·가스 회사",
    "desc": "전기·가스처럼 경기와 상관없이 쓰는 공공서비스 기업에 투자하는 ETF",
    "yahoo_name": "State Street Utilities Select Sector SPDR ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1998-12-22",
-   "price": 43.66,
-   "ttm_div": 1.211,
-   "yield_pct": 2.77,
+   "price": 42.62,
+   "ttm_div": 1.244,
+   "yield_pct": 2.92,
    "freq": "분기",
    "pay_months": [
     3,
@@ -3969,14 +3971,14 @@
    "pay_count": 4,
    "years_paid": 27,
    "cut_5y": false,
-   "div_5y_ago": 0.988,
-   "div_growth_5y_pct": 22.6,
+   "div_5y_ago": 1.0,
+   "div_growth_5y_pct": 24.4,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 24252790784.0,
+   "aum": 23268374528.0,
    "fee_pct": 0.08,
-   "vol_3y_pct": 15.9,
+   "vol_3y_pct": 15.8,
    "mdd_5y_pct": -28.1,
    "risk": "낮음",
    "checks": [
@@ -3994,7 +3996,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$24.3B",
+     "value": "$23.3B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -4018,15 +4020,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.8%",
+     "value": "2.9%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 216299251,
-   "need_100": 432598501,
-   "need_300": 1297795504,
+   "need_50": 205562696,
+   "need_100": 411125392,
+   "need_300": 1233376175,
    "status": "ok"
   },
   {
@@ -4038,11 +4040,11 @@
    "invests": "미국 생활필수품 기업",
    "desc": "식품·생활용품처럼 늘 사는 물건을 파는 기업에 투자하는 ETF",
    "yahoo_name": "State Street Consumer Staples Select Sector SPDR ETF",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-31",
    "first_date": "1998-12-22",
-   "price": 90.26,
-   "ttm_div": 2.197,
-   "yield_pct": 2.43,
+   "price": 87.88,
+   "ttm_div": 2.461,
+   "yield_pct": 2.8,
    "freq": "분기",
    "pay_months": [
     3,
@@ -4053,12 +4055,12 @@
    "pay_count": 4,
    "years_paid": 27,
    "cut_5y": false,
-   "div_5y_ago": 1.807,
-   "div_growth_5y_pct": 21.6,
+   "div_5y_ago": 1.755,
+   "div_growth_5y_pct": 40.2,
    "payout_pct": null,
    "debt_equity_pct": null,
    "market_cap": null,
-   "aum": 15027510272.0,
+   "aum": 16066493440.0,
    "fee_pct": 0.08,
    "vol_3y_pct": 13.6,
    "mdd_5y_pct": -17.8,
@@ -4078,7 +4080,7 @@
     },
     {
      "name": "운용 규모",
-     "value": "$15.0B",
+     "value": "$16.1B",
      "ok": true,
      "rule": "미국 10억달러·국내 1,000억원 이상"
     },
@@ -4102,15 +4104,15 @@
     },
     {
      "name": "배당수익률",
-     "value": "2.4%",
+     "value": "2.8%",
      "ok": true,
      "rule": "1.5~9.0%"
     }
    ],
    "pass": true,
-   "need_50": 246499778,
-   "need_100": 492999557,
-   "need_300": 1478998670,
+   "need_50": 214254361,
+   "need_100": 428508723,
+   "need_300": 1285526169,
    "status": "ok"
   }
  ]
