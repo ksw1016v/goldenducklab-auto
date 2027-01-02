@@ -1325,6 +1325,14 @@
    "repost": false,
    "media_id": "17919393597560343",
    "at": "2027-01-01 12:00:09"
+  },
+  {
+   "no": 58,
+   "slug": "etf-58",
+   "type": "reel",
+   "repost": false,
+   "media_id": "18667222822004226",
+   "at": "2027-01-02 12:00:32"
   }
  ],
  "etf_published": [
@@ -1384,7 +1392,8 @@
   "VEA",
   "VWO",
   "368590",
-  "BND"
+  "BND",
+  "AGG"
  ],
  "etf_reels": [
   "QQQ",
@@ -1438,7 +1447,8 @@
   "VEA",
   "VWO",
   "368590",
-  "BND"
+  "BND",
+  "AGG"
  ],
  "income_published": [
   "PG",
